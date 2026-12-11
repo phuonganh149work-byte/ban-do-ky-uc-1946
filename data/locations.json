@@ -42,34 +42,33 @@
       "timeLabel": { "vi": "3 – 19/12/1946", "en": "3 – 19 Dec 1946" },
       "name": { "vi": "Nhà lưu niệm Bác Hồ, làng Vạn Phúc", "en": "Uncle Hồ's Memorial House, Vạn Phúc Village" },
       "shortName": { "vi": "Vạn Phúc", "en": "Vạn Phúc" },
-      "address": { "vi": "Làng Vạn Phúc, Hà Đông, Hà Nội – [ĐIỀN NỘI DUNG]", "en": "Vạn Phúc Village, Hà Đông, Hanoi – [ĐIỀN NỘI DUNG]" },
+      "address": { "vi": "Số 6, ngõ 36 phố Cầu Am, làng Vạn Phúc, phường Hà Đông, Hà Nội", "en": "No. 6, Lane 36, Cầu Am Street, Vạn Phúc Village, Hà Đông Ward, Hanoi" },
       "summary": {
         "vi": "Nơi Chủ tịch Hồ Chí Minh viết Lời kêu gọi Toàn quốc kháng chiến.",
         "en": "Where President Hồ Chí Minh wrote the Appeal for National Resistance."
       },
       "story": {
-        "vi": "Từ ngày 3 đến 19/12/1946, Bác Hồ ở và làm việc trên căn gác 2 nhà cụ Nguyễn Văn Dương, làng Vạn Phúc (Hà Đông).\n\nTại đây, trong hai ngày 18–19/12/1946, Hội nghị Ban Thường vụ Trung ương Đảng quyết định phát động toàn quốc kháng chiến. Cũng tại căn gác này, Bác viết Lời kêu gọi Toàn quốc kháng chiến.\n\n[ĐIỀN NỘI DUNG]",
-        "en": "From 3 to 19 December 1946, Uncle Hồ lived and worked in the upstairs room of Mr Nguyễn Văn Dương's house in Vạn Phúc Village (Hà Đông).\n\nHere, on 18–19 December 1946, the Standing Committee of the Party Central Committee decided to launch the nationwide resistance. In this same room, Uncle Hồ wrote the Appeal for National Resistance.\n\n[ĐIỀN NỘI DUNG]"
+        "vi": "Từ ngày 3 đến 19/12/1946, Bác Hồ ở và làm việc trên căn gác 2 nhà cụ Nguyễn Văn Dương, làng Vạn Phúc (Hà Đông).\n\nTại đây, trong hai ngày 18–19/12/1946, Hội nghị Ban Thường vụ Trung ương Đảng quyết định phát động toàn quốc kháng chiến. Cũng tại căn gác này, Bác viết Lời kêu gọi Toàn quốc kháng chiến.\n\nTháng 12 năm 1946, khi vận mệnh đất nước đứng trước bước ngoặt lịch sử, Người chọn ngôi nhà bình dị của gia đình ông Nguyễn Văn Dương ở làng lụa Vạn Phúc làm nơi ở và làm việc. Giữa không khí khẩn trương chuẩn bị kháng chiến, những quyết định trọng đại của dân tộc đã được bàn bạc và thống nhất tại đây. Từ căn nhà của một làng nghề truyền thống, lời hiệu triệu thiêng liêng ra đời, khơi dậy tinh thần đoàn kết và ý chí bảo vệ độc lập của toàn dân tộc.\n\nDi tích được xếp hạng cấp quốc gia năm 1975. Ngày nay, ngôi nhà được gìn giữ như một chứng tích lịch sử, với không gian lưu niệm, tư liệu và hiện vật về thời khắc đất nước đứng lên bảo vệ nền độc lập.",
+        "en": "From 3 to 19 December 1946, Uncle Hồ lived and worked in the upstairs room of Mr Nguyễn Văn Dương's house in Vạn Phúc Village (Hà Đông).\n\nHere, on 18–19 December 1946, the Standing Committee of the Party Central Committee decided to launch the nationwide resistance. In this same room, Uncle Hồ wrote the Appeal for National Resistance.\n\nIn December 1946, as the country stood at a historic turning point, he chose the modest home of Mr Nguyễn Văn Dương's family in the silk-weaving village of Vạn Phúc as his place to live and work. Amid urgent preparations for the resistance, the nation's gravest decisions were discussed and agreed here. From a house in a traditional craft village, the solemn call was born, rousing the whole nation's unity and will to defend its independence.\n\nThe site was ranked a national relic in 1975. Today the house is preserved as a historical witness, with a memorial space, documents and artefacts recalling the moment the country rose to defend its independence."
       },
       "journeyLead": {
         "vi": "18 – 19/12/1946. Trên căn gác nhỏ ở làng Vạn Phúc, quyết định toàn quốc kháng chiến được đưa ra, và Lời kêu gọi được viết nên.",
         "en": "18 – 19 Dec 1946. In a small upstairs room in Vạn Phúc, the decision to resist was made, and the Appeal was written."
       },
       "images": [
-        { "src": "", "caption": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" }, "source": "[ĐIỀN NỘI DUNG]", "aiGenerated": false }
+        { "src": "assets/img/van-phuc/nay-1.jpg", "caption": { "vi": "Cổng nhà lưu niệm, làng Vạn Phúc", "en": "The gate of the memorial house, Vạn Phúc Village" }, "source": "Ảnh: Nhóm thực hiện dự án", "aiGenerated": false },
+        { "src": "assets/img/van-phuc/nay-2.jpg", "caption": { "vi": "Biển Nhà lưu niệm Chủ tịch Hồ Chí Minh viết Lời kêu gọi Toàn quốc kháng chiến", "en": "Plaque of the memorial house where President Hồ Chí Minh wrote the Appeal" }, "source": "Ảnh: Nhóm thực hiện dự án", "aiGenerated": false },
+        { "src": "assets/img/van-phuc/nay-3.jpg", "caption": { "vi": "Nhóm dâng hương tại nhà lưu niệm", "en": "The team offering incense at the memorial house" }, "source": "Ảnh: Nhóm thực hiện dự án", "aiGenerated": false },
+        { "src": "assets/img/van-phuc/nay-4.jpg", "caption": { "vi": "Không gian trưng bày tư liệu và khung dệt lụa Vạn Phúc", "en": "Exhibition space with documents and a Vạn Phúc silk loom" }, "source": "Ảnh: Nhóm thực hiện dự án", "aiGenerated": false },
+        { "src": "assets/img/van-phuc/nay-5.jpg", "caption": { "vi": "Tư liệu trưng bày tại nhà lưu niệm", "en": "Documents on display at the memorial house" }, "source": "Ảnh: Nhóm thực hiện dự án", "aiGenerated": false }
       ],
       "youtube": "[ĐIỀN LINK]",
-      "pano360": [
-        { "src": "", "caption": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" }, "source": "[ĐIỀN NỘI DUNG]" }
-      ],
+      "pano360": [],
       "podcast": "[ĐIỀN LINK]",
-      "thenNow": {
-        "then": { "src": "", "caption": { "vi": "", "en": "" }, "source": "" },
-        "now":  { "src": "", "caption": { "vi": "", "en": "" }, "source": "" }
-      },
+      "thenNow": {},
       "visit": {
-        "hours": { "vi": "[ĐIỀN NỘI DUNG]", "en": "[ĐIỀN NỘI DUNG]" },
-        "note":  { "vi": "", "en": "" }
+        "hours": { "vi": "8h00 – 17h00, thứ Hai đến thứ Sáu. Miễn phí vé tham quan.", "en": "8:00 am – 5:00 pm, Monday to Friday. Free admission." },
+        "note":  { "vi": "Chưa có thông tin chính thức về bãi gửi xe riêng của di tích; nên hỏi ban quản lý hoặc gửi tại điểm trông giữ xe hợp pháp gần khu vực. Du khách có thể tham quan không gian lưu niệm, tìm hiểu tư liệu và hiện vật lịch sử.", "en": "There is no confirmed parking at the site; ask the management or use a licensed parking spot nearby. Visitors can see the memorial space, documents and historical artefacts." }
       },
       "quiz": {
         "question": { "vi": "Chủ tịch Hồ Chí Minh viết Lời kêu gọi Toàn quốc kháng chiến ở đâu?", "en": "Where did President Hồ Chí Minh write the Appeal for National Resistance?" },
@@ -90,33 +89,39 @@
       "layer": "loi-keu-goi",
       "featured": true,
       "journeyOrder": 2,
-      "coords": "[ĐIỀN TỌA ĐỘ]",
+      "coords": [20.938536, 105.6963292],
       "dateStart": "1946-12-20T06:00",
       "dateEnd": "1946-12-20T06:00",
       "timeLabel": { "vi": "6:00 sáng 20/12/1946", "en": "6:00 am, 20 Dec 1946" },
       "name": { "vi": "Hang Trầm, chùa Trầm", "en": "Trầm Cave, Trầm Pagoda" },
       "shortName": { "vi": "Hang Trầm", "en": "Trầm Cave" },
-      "address": { "vi": "Phụng Châu, Chương Mỹ, Hà Nội – [ĐIỀN NỘI DUNG]", "en": "Phụng Châu, Chương Mỹ, Hanoi – [ĐIỀN NỘI DUNG]" },
+      "address": { "vi": "Khu danh thắng núi Trầm, thôn Long Châu, khu vực Phụng Châu, phường Chương Mỹ, Hà Nội", "en": "Trầm Mountain scenic area, Long Châu hamlet, Phụng Châu area, Chương Mỹ Ward, Hanoi" },
       "summary": {
         "vi": "Nơi Đài Tiếng nói Việt Nam phát đi Lời kêu gọi Toàn quốc kháng chiến lúc 6 giờ sáng 20/12/1946.",
         "en": "Where the Voice of Vietnam broadcast the Appeal for National Resistance at 6 am on 20 December 1946."
       },
       "story": {
-        "vi": "Đêm 19/12/1946, Đài Tiếng nói Việt Nam sơ tán về hang Trầm, chùa Trầm (Phụng Châu, Chương Mỹ).\n\nLúc 6 giờ sáng ngày 20/12/1946, từ nơi đây, Lời kêu gọi Toàn quốc kháng chiến được phát đi.\n\n[ĐIỀN NỘI DUNG]",
-        "en": "On the night of 19 December 1946, the Voice of Vietnam radio station was evacuated to Trầm Cave at Trầm Pagoda (Phụng Châu, Chương Mỹ).\n\nAt 6 am on 20 December 1946, the Appeal for National Resistance was broadcast from here.\n\n[ĐIỀN NỘI DUNG]"
+        "vi": "Đêm 19/12/1946, Đài Tiếng nói Việt Nam sơ tán về hang Trầm, chùa Trầm (Phụng Châu, Chương Mỹ).\n\nLúc 6 giờ sáng ngày 20/12/1946, từ nơi đây, Lời kêu gọi Toàn quốc kháng chiến được phát đi.\n\nKhi cuộc kháng chiến vừa bùng nổ, Đài phải rời Hà Nội để duy trì hoạt động trong điều kiện chiến tranh. Hang Trầm, trong quần thể núi Trầm, trở thành địa điểm phát sóng quan trọng: Đài hoạt động tại đây từ ngày 20/12/1946 đến 04/03/1947. Sáng 20/12/1946, Đài phát đi toàn văn Lời kêu gọi của Chủ tịch Hồ Chí Minh, đưa tiếng nói của Người đến đồng bào và chiến sĩ khắp mọi miền. Tiếng nói phát ra từ hang đá không chỉ truyền tin mà còn tiếp thêm niềm tin và ý chí cho toàn dân tộc.\n\nChùa Trầm (Long Tiên tự) nằm trong quần thể danh thắng núi Trầm, nổi bật với cảnh quan núi đá và hệ thống hang động. Ngày nay, Hang Trầm vẫn lưu giữ dấu ấn của thời kỳ lịch sử đặc biệt này.",
+        "en": "On the night of 19 December 1946, the Voice of Vietnam radio station was evacuated to Trầm Cave at Trầm Pagoda (Phụng Châu, Chương Mỹ).\n\nAt 6 am on 20 December 1946, the Appeal for National Resistance was broadcast from here.\n\nAs the war broke out, the station had to leave Hanoi to keep broadcasting under wartime conditions. Trầm Cave, in the Trầm Mountain complex, became an important broadcasting site: the station worked here from 20 December 1946 to 4 March 1947. On the morning of 20 December 1946 it broadcast the full text of President Hồ Chí Minh's Appeal, carrying his voice to people and soldiers across the country. The voice from the rock cave did more than carry news: it gave the whole nation faith and resolve.\n\nTrầm Pagoda (Long Tiên Pagoda) lies in the Trầm Mountain scenic complex, known for its limestone landscape and caves. Today Trầm Cave still holds the mark of this special moment in history."
       },
       "journeyLead": {
         "vi": "6 giờ sáng 20/12/1946. Từ lòng hang Trầm, Lời kêu gọi vang lên trên sóng Đài Tiếng nói Việt Nam.",
         "en": "6 am, 20 Dec 1946. From inside Trầm Cave, the Appeal went out over the Voice of Vietnam."
       },
-      "images": [],
+      "images": [
+        { "src": "assets/img/hang-tram/nay-1.jpg", "caption": { "vi": "Sân chùa Trầm (Long Tiên tự)", "en": "The courtyard of Trầm Pagoda (Long Tiên Pagoda)" }, "source": "Ảnh: Nhóm thực hiện dự án", "aiGenerated": false },
+        { "src": "assets/img/hang-tram/nay-2.jpg", "caption": { "vi": "Bên trong hang Trầm", "en": "Inside Trầm Cave" }, "source": "Ảnh: Nhóm thực hiện dự án", "aiGenerated": false },
+        { "src": "assets/img/hang-tram/nay-3.jpg", "caption": { "vi": "Nhóm thực hiện dự án tại hang Trầm", "en": "The project team at Trầm Cave" }, "source": "Ảnh: Nhóm thực hiện dự án", "aiGenerated": false },
+        { "src": "assets/img/hang-tram/tu-lieu-1.jpg", "caption": { "vi": "Bia ghi dấu địa điểm đầu tiên Đài Tiếng nói Việt Nam phát sóng sau khi rời Hà Nội (20/12/1946 – 4/3/1947)", "en": "Plaque marking the Voice of Vietnam's first site after leaving Hanoi (20 Dec 1946 – 4 Mar 1947)" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false },
+        { "src": "assets/img/hang-tram/tu-lieu-2.jpg", "caption": { "vi": "Bia đá trong hang Trầm", "en": "Stone plaque inside Trầm Cave" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false }
+      ],
       "youtube": "[ĐIỀN LINK]",
       "pano360": [],
       "podcast": "[ĐIỀN LINK]",
       "thenNow": {},
       "visit": {
         "hours": { "vi": "[ĐIỀN NỘI DUNG]", "en": "[ĐIỀN NỘI DUNG]" },
-        "note":  { "vi": "", "en": "" }
+        "note":  { "vi": "Có thể tìm điểm trông giữ xe ở chân núi Trầm hoặc khu vực chùa; nên hỏi nơi gửi xe và mức phí khi đến. Ghim trên bản đồ đặt tại chùa Trầm, hang nằm trong cùng quần thể núi Trầm.", "en": "Look for parking at the foot of Trầm Mountain or near the pagoda; check the spot and fee on arrival. The map pin marks Trầm Pagoda; the cave is in the same Trầm Mountain complex." }
       },
       "quiz": {
         "question": { "vi": "Lời kêu gọi Toàn quốc kháng chiến được phát đi từ hang Trầm vào lúc nào?", "en": "When was the Appeal broadcast from Trầm Cave?" },
@@ -143,27 +148,29 @@
       "timeLabel": { "vi": "20:03 ngày 19/12/1946", "en": "8:03 pm, 19 Dec 1946" },
       "name": { "vi": "Pháo đài Láng", "en": "Láng Fort" },
       "shortName": { "vi": "Pháo đài Láng", "en": "Láng Fort" },
-      "address": { "vi": "[ĐIỀN NỘI DUNG]", "en": "[ĐIỀN NỘI DUNG]" },
+      "address": { "vi": "Khu di tích Pháo đài Láng, phố Pháo Đài Láng, phường Láng, Hà Nội (gần tuyến đường Huỳnh Thúc Kháng kéo dài)", "en": "Láng Fort relic site, Pháo Đài Láng Street, Láng Ward, Hanoi (near the Huỳnh Thúc Kháng extension)" },
       "summary": {
         "vi": "Được cho là nơi bắn loạt pháo đầu tiên mở đầu cuộc kháng chiến ở Hà Nội.",
         "en": "Believed to be where the first artillery salvo opening the resistance in Hanoi was fired."
       },
       "story": {
-        "vi": "Pháo đài Láng được cho là nơi bắn loạt pháo đầu tiên, mở đầu cuộc kháng chiến ở Hà Nội tối 19/12/1946.\n\n[ĐIỀN NỘI DUNG]",
-        "en": "Láng Fort is believed to be where the first artillery salvo was fired, opening the resistance in Hanoi on the evening of 19 December 1946.\n\n[ĐIỀN NỘI DUNG]"
+        "vi": "Pháo đài Láng được cho là nơi bắn loạt pháo đầu tiên, mở đầu cuộc kháng chiến ở Hà Nội tối 19/12/1946.\n\nĐêm 19/12/1946, sau nhiều nỗ lực giữ gìn hòa bình không thành, quân và dân Hà Nội sẵn sàng bước vào cuộc kháng chiến để bảo vệ nền độc lập non trẻ. Đúng 20 giờ 03 phút, khi điện trong thành phố vụt tắt, Pháo đài Láng được cho là đã nổ những phát pháo đầu tiên, mở màn cho cuộc chiến đấu của quân và dân Thủ đô. Tiếng pháo giữa đêm đông không chỉ là hiệu lệnh quân sự mà còn trở thành biểu tượng của tinh thần bất khuất.\n\nTrong 60 ngày đêm chiến đấu, những người lính pháo binh nơi đây đã cùng quân dân Hà Nội góp phần giam chân quân địch, bảo vệ Thủ đô và tạo điều kiện cho cuộc kháng chiến trường kỳ.\n\nPháo đài được xây dựng từ năm 1941. Di tích được tu bổ, tôn tạo, hoàn thành vào tháng 4/2025 và chỉnh trang thành không gian mở – một địa chỉ đỏ lưu giữ ký ức về tinh thần “Quyết tử cho Tổ quốc quyết sinh”.",
+        "en": "Láng Fort is believed to be where the first artillery salvo was fired, opening the resistance in Hanoi on the evening of 19 December 1946.\n\nOn that night, after many failed efforts to keep the peace, Hanoi's soldiers and people stood ready to fight for their young independence. At exactly 8:03 pm, as the city's lights went out, Láng Fort is believed to have fired the first shells, opening the capital's battle. The guns in the winter night were more than a military signal: they became a symbol of an unyielding spirit.\n\nDuring the 60 days and nights of fighting, the gunners here joined Hanoi's soldiers and people in pinning down the enemy, defending the capital and buying time for the long resistance.\n\nThe fort was built in 1941. The site was restored, with the work completed in April 2025, and turned into an open space – a place of remembrance for the spirit of “Dying for the Fatherland so it may live”."
       },
       "journeyLead": {
         "vi": "20 giờ 03, 19/12/1946. Pháo đài Láng – nơi được cho là đã bắn loạt pháo đầu tiên mở đầu kháng chiến ở Hà Nội.",
         "en": "8:03 pm, 19 Dec 1946. Láng Fort – believed to be where the first salvo of the resistance in Hanoi was fired."
       },
-      "images": [],
+      "images": [
+        { "src": "assets/img/phao-dai-lang/nay-1.jpg", "caption": { "vi": "Khu di tích Pháo đài Láng sau khi tu bổ, tôn tạo", "en": "Láng Fort relic site after restoration" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false }
+      ],
       "youtube": "[ĐIỀN LINK]",
       "pano360": [],
       "podcast": "[ĐIỀN LINK]",
       "thenNow": {},
       "visit": {
-        "hours": { "vi": "[ĐIỀN NỘI DUNG]", "en": "[ĐIỀN NỘI DUNG]" },
-        "note":  { "vi": "", "en": "" }
+        "hours": { "vi": "Không gian mở cho người dân và du khách tham quan; chưa có thông tin giờ mở cửa chính thức.", "en": "An open space for residents and visitors; no official opening hours published." },
+        "note":  { "vi": "Di tích được tu bổ, tôn tạo, hoàn thành tháng 4/2025.", "en": "The site's restoration was completed in April 2025." }
       },
       "quiz": {
         "question": { "vi": "Pháo đài Láng được cho là nơi đã diễn ra sự kiện nào?", "en": "Láng Fort is believed to be where what happened?" },
