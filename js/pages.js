@@ -5,6 +5,8 @@
      #/tour        gợi ý tour
      #/ho-chieu    sổ hộ chiếu ký ức
      #/tri-an      góc tri ân (Google Form)
+     #/nhan-gui    nhắn gửi các bác cựu chiến binh (Padlet)
+     #/podcast     3 tập podcast + giới thiệu diễn giả
      #/ve-du-an    về dự án
      #/nguon       nguồn tư liệu
    ========================================================= */
@@ -36,9 +38,7 @@
 
       <section class="paper-card">
         <h2 class="sub">${t('contestVideo')}</h2>
-        ${U.youtubeId(p.contestVideo && p.contestVideo.url)
-          ? `<div class="yt-frame"><iframe src="https://www.youtube-nocookie.com/embed/${U.youtubeId(p.contestVideo.url)}?rel=0" title="${U.esc(U.tx(p.contestVideo.title))}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`
-          : link(p.contestVideo && p.contestVideo.url, t('watch'))}
+        ${contestVideo(p.contestVideo || {}, link)}
       </section>
 
       <section class="paper-card">
@@ -48,18 +48,77 @@
             ${U.isReal(w.photo) ? `<figure><img src="${U.esc(w.photo)}" alt="${U.esc(w.name)}" loading="lazy">${U.isReal(w.photoSource) ? `<figcaption class="credit">${t('sourceLabel')}: ${U.esc(w.photoSource)}</figcaption>` : ''}</figure>` : `<div class="witness__ph" aria-hidden="true">${App.icons.ui('book')}</div>`}
             <div><b class="${ph(w.name)}">${U.esc(w.name)}</b>
             <p class="${ph(U.tx(w.bio))}">${U.esc(U.tx(w.bio))}</p>
-            ${link(w.video, t('watch'))}</div>
+            ${U.isReal(w.video) ? link(w.video, t('watch')) : ''}</div>
           </li>`).join('')}</ul>
       </section>
 
       <section class="paper-card">
         <h2 class="sub">${t('podcasts')}</h2>
-        <ol class="podcasts">${(p.podcasts || []).map(ep => `
-          <li><b class="${ph(U.tx(ep.title))}">${U.esc(U.tx(ep.title))}</b>
-            ${U.hasText(U.tx(ep.description)) ? `<p>${U.esc(U.tx(ep.description))}</p>` : ''}
-            ${U.isReal(ep.url) ? App.panel.podcastPlayer(ep.url, U.tx(ep.title)) : `<span class="muted">${t('updating')}</span>`}
-          </li>`).join('')}</ol>
+        <a class="btn-stamp" href="#/podcast">${App.icons.ui('headphones')} ${t('seePodcasts')}</a>
       </section>`;
+    // ảnh bìa YouTube trong podcast: bấm để phát
+    U.$$('.yt', body).forEach(btn => btn.addEventListener('click', () => {
+      const wrap = document.createElement('div');
+      wrap.className = 'yt-frame';
+      wrap.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(btn.dataset.yt)}?autoplay=1&rel=0" title="YouTube" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
+      btn.replaceWith(wrap);
+    }));
+  }
+
+  /* ---- Video dự thi: nhận link YouTube hoặc Google Drive (file phải để "Bất kỳ ai có đường liên kết") ---- */
+  function driveId(url) {
+    const m = String(url || '').match(/drive\.google\.com\/(?:file\/d\/|open\?id=)([\w-]{10,})/);
+    return m ? m[1] : '';
+  }
+  function contestVideo(v, link) {
+    const title = U.esc(U.tx(v.title) || t('contestVideo'));
+    let player;
+    if (U.youtubeId(v.url)) {
+      player = `<div class="yt-frame"><iframe src="https://www.youtube-nocookie.com/embed/${U.youtubeId(v.url)}?rel=0" title="${title}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;
+    } else if (driveId(v.url)) {
+      const id = encodeURIComponent(driveId(v.url));
+      player = `<div class="drive-frame"><iframe src="https://drive.google.com/file/d/${id}/preview" title="${title}" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+        <a class="btn-mini" href="https://drive.google.com/file/d/${id}/view" target="_blank" rel="noopener">${App.icons.ui('external')} ${t('openDrive')}</a>`;
+    } else {
+      player = link(v.url, t('watch'));
+    }
+    const intro = U.hasText(U.tx(v.description))
+      ? `<details class="video-intro" open><summary>${t('videoIntro')}</summary><div class="story">${U.paragraphs(U.tx(v.description))}</div></details>` : '';
+    return `<p><b>${title}</b></p>${player}${intro}`;
+  }
+
+  /* ---- Trang Nhắn gửi các bác cựu chiến binh (mở từ nút trên màn hình chính) ---- */
+  function message(body) {
+    const card = padlet();
+    body.innerHTML = `
+      <div class="thanks-hero">
+        <svg viewBox="0 0 24 24" aria-hidden="true">${App.icons.glyph('flower', '#a8261b')}</svg>
+        <p class="page__intro">${t('thanksIntro')}</p>
+      </div>${card || `<p class="muted">${t('updating')}</p>`}`;
+  }
+
+  /* ---- Trang Podcast: 3 tập, mỗi tập có giới thiệu diễn giả ---- */
+  function podcastPage(body) {
+    const ph = s => (String(s).indexOf('[ĐIỀN') !== -1 ? 'placeholder' : '');
+    const eps = App.data.project.podcasts || [];
+    body.innerHTML = `<p class="page__intro">${t('podcastIntro')}</p>` + eps.map((ep, i) => {
+      const sp = ep.speaker || {};
+      const photo = U.isReal(sp.photo)
+        ? `<figure><img src="${U.esc(sp.photo)}" alt="${U.esc(sp.name)}" loading="lazy">${U.isReal(sp.photoSource) ? `<figcaption class="credit">${t('sourceLabel')}: ${U.esc(sp.photoSource)}</figcaption>` : ''}</figure>`
+        : `<div class="witness__ph" aria-hidden="true">${App.icons.ui('headphones')}</div>`;
+      const speaker = U.hasText(sp.name) ? `
+        <div class="ep__speaker">${photo}
+          <div><span class="ep__label">${t('speaker')}</span><br><b class="${ph(sp.name)}">${U.esc(sp.name)}</b>
+            ${U.hasText(U.tx(sp.bio)) ? `<p class="${ph(U.tx(sp.bio))}">${U.esc(U.tx(sp.bio))}</p>` : ''}</div>
+        </div>` : '';
+      return `
+        <section class="paper-card ep">
+          <h2 class="ep__title ${ph(U.tx(ep.title))}">${U.esc(U.tx(ep.title))}</h2>
+          ${U.hasText(U.tx(ep.description)) ? `<p>${U.esc(U.tx(ep.description))}</p>` : ''}
+          ${speaker}
+          ${U.isReal(ep.url) ? App.panel.podcastPlayer(ep.url, U.tx(ep.title)) : `<span class="muted">${t('updating')}</span>`}
+        </section>`;
+    }).join('');
     // ảnh bìa YouTube trong podcast: bấm để phát
     U.$$('.yt', body).forEach(btn => btn.addEventListener('click', () => {
       const wrap = document.createElement('div');
@@ -139,6 +198,8 @@
     'tour': { title: 'tourTitle', render: b => App.tours.renderPage(b) },
     'ho-chieu': { title: 'passportTitle', render: b => App.passport.renderPage(b) },
     'tri-an': { title: 'thanksTitle', render: thanks },
+    'nhan-gui': { title: 'messageTitle', render: message },
+    'podcast': { title: 'podcastTitle', render: podcastPage },
     've-du-an': { title: 'aboutTitle', render: about },
     'nguon': { title: 'sourcesTitle', render: sources }
   };
@@ -194,6 +255,8 @@
     pageEl = U.$('#page');
     titleEl = U.$('#page-title');
     bodyEl = U.$('#page-body');
+    // vẽ icon cho hai nút nhanh trên màn hình chính
+    U.$$('.quick [data-icon]').forEach(s => { s.innerHTML = App.icons.ui(s.dataset.icon); });
     const btnMenu = U.$('#btn-menu');
     btnMenu.innerHTML = App.icons.ui('menu');
     btnMenu.addEventListener('click', e => {
