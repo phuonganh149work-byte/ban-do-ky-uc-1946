@@ -149,6 +149,23 @@
 .podcasts { padding-left: 20px; margin: 0; }
 .podcasts li { margin-bottom: 14px; }
 
+/* ---- Video dự thi nhúng từ Google Drive (khung 16:9) ---- */
+.drive-frame { position: relative; aspect-ratio: 16 / 9; background: #000; border: 2px solid var(--ink); margin-bottom: 10px; }
+.drive-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-intro { margin-top: 12px; }
+.video-intro summary { cursor: pointer; font-family: var(--f-mono); font-size: 13px; font-weight: 600; color: var(--red-dark); padding: 8px 0; }
+
+/* ---- Trang Podcast: mỗi tập là một thẻ, có khung giới thiệu diễn giả ---- */
+.ep { margin-bottom: 16px; }
+.ep__no { font-family: var(--f-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--red); margin: 0 0 4px; }
+.ep__title { font-family: var(--f-title); font-size: 19px; margin: 0 0 8px; }
+.ep__speaker { display: flex; gap: 12px; align-items: flex-start; padding: 10px; margin: 10px 0; background: rgba(205, 183, 138, .25); border-left: 4px solid var(--red); }
+.ep__speaker figure { margin: 0; flex: none; }
+.ep__speaker img, .ep__speaker .witness__ph { width: 64px; height: 80px; object-fit: cover; }
+.ep__speaker .witness__ph .ui-icon { width: 24px; height: 24px; }
+.ep__speaker p { margin: 2px 0 0; font-size: 14px; }
+.ep__label { font-family: var(--f-mono); font-size: 11px; text-transform: uppercase; color: var(--ink-soft); }
+
 /* ---------- Góc tri ân ---------- */
 .thanks-hero { text-align: center; }
 .thanks-hero svg { width: 64px; height: 64px; }

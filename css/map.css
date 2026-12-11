@@ -124,6 +124,17 @@
 .fab__icon .ui-icon { width: 20px; height: 20px; display: block; }
 body.journey-on .fab, body.tour-on .fab { display: none; }
 
+/* ---------- Hai nút nhanh: Nhắn gửi + Podcast (xếp dưới nút Mục lục) ---------- */
+.quick {
+  position: fixed; z-index: 850;
+  top: calc(var(--top-h) + 62px); left: 10px;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  pointer-events: none;
+}
+.quick .fab { position: static; pointer-events: auto; text-decoration: none; color: var(--ink); min-height: 40px; padding: 5px 11px; font-size: 12px; }
+.quick .fab--red { background: var(--red); color: var(--paper-light); border-color: var(--red-dark); box-shadow: 2px 2px 0 var(--red-dark); }
+.quick .fab:active { transform: translate(2px, 2px); box-shadow: none; }
+
 /* ---------- Ngăn mục lục hồ sơ ---------- */
 .catalog {
   position: fixed; z-index: 1200;
