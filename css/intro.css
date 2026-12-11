@@ -1,0 +1,62 @@
+/* =========================================================
+   intro.css – Màn mở đầu với đồng hồ cổ.
+   ========================================================= */
+.intro {
+  position: fixed; inset: 0; z-index: 3000;
+  display: grid; place-items: center;
+  padding: 24px 20px 40px;
+  text-align: center;
+  overflow-y: auto;
+}
+.intro__inner { position: relative; width: 100%; max-width: 440px; }
+.intro__kicker {
+  margin: 34px 0 4px;
+  font-family: var(--f-mono); font-size: 12px; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--red);
+}
+.clock { position: relative; width: min(66vw, 290px); aspect-ratio: 1; margin: 12px auto 18px; }
+.clock__svg { width: 100%; height: 100%; display: block; filter: drop-shadow(3px 5px 6px rgba(43, 36, 32, .35)); }
+.clock__rim { fill: var(--brown); }
+.clock__face { fill: #f4ead0; stroke: var(--ink); stroke-width: 1.5; }
+.clock__marks line { stroke: var(--ink); }
+.clock__nums text { font-family: var(--f-title); font-size: 13px; font-weight: 600; fill: var(--ink); text-anchor: middle; }
+.clock__brand { font-family: var(--f-mono); font-size: 7px; letter-spacing: .12em; fill: var(--ink-soft); text-anchor: middle; }
+.hand { transform-origin: 100px 100px; transform-box: view-box; transition: transform .28s cubic-bezier(.4, 2.2, .55, 1); }
+.hand--hour path, .hand--min path { fill: var(--ink); }
+.hand--sec line { stroke: var(--red); stroke-width: 1.4; }
+.hand--sec circle { fill: var(--red); }
+.clock__pin { fill: var(--gold); stroke: var(--ink); stroke-width: 1.2; }
+
+/* Dấu "20:03" đóng xuống khi đồng hồ điểm giờ */
+.intro__stamp {
+  position: absolute; right: -6%; bottom: 4%;
+  padding: 2px 10px;
+  font-family: var(--f-mono); font-weight: 600; font-size: 30px;
+  color: var(--red); border: 3px solid var(--red); border-radius: 4px;
+  transform: rotate(-12deg);
+  opacity: 0;
+  mix-blend-mode: multiply;
+}
+.intro.is-struck .intro__stamp { animation: stamp-drop .6s cubic-bezier(.2, .9, .3, 1.3) both; }
+.intro.is-struck .clock { animation: clock-shake .4s; }
+@keyframes clock-shake { 30% { transform: rotate(-1.5deg); } 60% { transform: rotate(1deg); } }
+
+.intro__place { margin: 0; min-height: 1.5em; font-family: var(--f-title); font-style: italic; font-weight: 600; font-size: 24px; color: var(--ink); }
+.intro__time { margin: 2px 0 10px; min-height: 1.4em; font-size: 19px; font-weight: 600; color: var(--red); }
+.intro__actions { transition: opacity .3s; }
+.intro__actions.is-hidden { opacity: 0; pointer-events: none; }
+.intro__note { margin: 10px 0 0; font-family: var(--f-mono); font-size: 12px; color: var(--ink-soft); }
+.intro__skip {
+  position: fixed; top: calc(10px + env(safe-area-inset-top, 0px)); right: 10px;
+  min-height: 44px; padding: 8px 14px;
+  font-family: var(--f-mono); font-size: 14px; font-weight: 600;
+  background: none; border: none; text-decoration: underline; color: var(--ink);
+}
+.intro__lang { position: fixed; top: calc(10px + env(safe-area-inset-top, 0px)); left: 10px; }
+.intro__band { position: fixed; left: 0; right: 0; bottom: 14px; }
+
+/* Rời màn mở đầu: tờ giấy lật lên */
+.intro.is-leaving { animation: intro-leave .9s cubic-bezier(.6, 0, .4, 1) forwards; transform-origin: 50% 0; }
+@keyframes intro-leave {
+  to { transform: perspective(1400px) rotateX(75deg) translateY(-40%); opacity: 0; }
+}
