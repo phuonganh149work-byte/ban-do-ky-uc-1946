@@ -1,0 +1,806 @@
+{
+  "meta": {
+    "title": { "vi": "Bản đồ số – Hành trình Ký ức Toàn quốc kháng chiến 1946", "en": "Digital Map – Memory Journey of the 1946 National Resistance" },
+    "subtitle": { "vi": "Kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 – 19/12/2026)", "en": "80th anniversary of the National Resistance Day (19 Dec 1946 – 19 Dec 2026)" },
+    "mapCenter": [21.0285, 105.8542],
+    "mapZoom": 12,
+    "backgroundAudio": "",
+    "backgroundAudioCredit": "[ĐIỀN NỘI DUNG]",
+    "timeline": {
+      "start": "1946-12-19T00:00",
+      "end": "1947-02-17T23:59",
+      "milestones": [
+        { "at": "1946-12-19T20:03", "label": { "vi": "20:03 – Hiệu lệnh mở đầu kháng chiến", "en": "20:03 – The signal to begin the resistance" } },
+        { "at": "1946-12-20T06:00", "label": { "vi": "6:00 – Phát đi Lời kêu gọi Toàn quốc kháng chiến", "en": "6:00 – The Appeal is broadcast" } },
+        { "at": "1946-12-21T00:00", "label": { "vi": "21/12 – Chiến đấu tại trường Trưng Vương", "en": "21 Dec – Fighting at Trưng Vương School" } },
+        { "at": "1946-12-23T00:00", "label": { "vi": "23/12 – Hy sinh tại số 18 Nguyễn Du", "en": "23 Dec – Sacrifice at 18 Nguyễn Du" } },
+        { "at": "1946-12-25T00:00", "label": { "vi": "25/12 – Chiến lũy Ô Cầu Dền bắt đầu giữ chân địch", "en": "25 Dec – Ô Cầu Dền barricade begins" } },
+        { "at": "1947-01-15T00:00", "label": { "vi": "15/1/1947 – Kết thúc 21 ngày giữ chiến lũy Ô Cầu Dền", "en": "15 Jan 1947 – End of 21 days at Ô Cầu Dền" } },
+        { "at": "1947-02-11T00:00", "label": { "vi": "11–13/2/1947 – Chợ Đồng Xuân bị ném bom", "en": "11–13 Feb 1947 – Đồng Xuân Market bombed" } },
+        { "at": "1947-02-17T00:00", "label": { "vi": "17/2/1947 – Khép lại 60 ngày đêm", "en": "17 Feb 1947 – End of the 60 days and nights" } }
+      ]
+    }
+  },
+
+  "layers": [
+    { "id": "loi-keu-goi", "order": 1, "icon": "seal",   "color": "#a8261b", "name": { "vi": "Quyết định và Lời kêu gọi", "en": "The Decision and the Appeal" } },
+    { "id": "hieu-lenh",   "order": 2, "icon": "flame",  "color": "#b8561d", "name": { "vi": "Hiệu lệnh 20h03 ngày 19/12/1946", "en": "The 20:03 signal, 19 Dec 1946" } },
+    { "id": "chien-truong","order": 3, "icon": "star",   "color": "#5b3a1e", "name": { "vi": "Chiến trường 60 ngày đêm", "en": "The 60-day battlefield" } },
+    { "id": "chi-huy",     "order": 4, "icon": "flag",   "color": "#4f5a2c", "name": { "vi": "Chỉ huy Liên khu 1", "en": "Inter-zone 1 command" } },
+    { "id": "tuong-niem",  "order": 5, "icon": "flower", "color": "#8a6a16", "name": { "vi": "Tưởng niệm", "en": "Remembrance" } }
+  ],
+
+  "locations": [
+    {
+      "id": "van-phuc",
+      "layer": "loi-keu-goi",
+      "featured": true,
+      "journeyOrder": 1,
+      "coords": "[ĐIỀN TỌA ĐỘ]",
+      "dateStart": "1946-12-03",
+      "dateEnd": "1946-12-19",
+      "timeLabel": { "vi": "3 – 19/12/1946", "en": "3 – 19 Dec 1946" },
+      "name": { "vi": "Nhà lưu niệm Bác Hồ, làng Vạn Phúc", "en": "Uncle Hồ's Memorial House, Vạn Phúc Village" },
+      "shortName": { "vi": "Vạn Phúc", "en": "Vạn Phúc" },
+      "address": { "vi": "Làng Vạn Phúc, Hà Đông, Hà Nội – [ĐIỀN NỘI DUNG]", "en": "Vạn Phúc Village, Hà Đông, Hanoi – [ĐIỀN NỘI DUNG]" },
+      "summary": {
+        "vi": "Nơi Chủ tịch Hồ Chí Minh viết Lời kêu gọi Toàn quốc kháng chiến.",
+        "en": "Where President Hồ Chí Minh wrote the Appeal for National Resistance."
+      },
+      "story": {
+        "vi": "Từ ngày 3 đến 19/12/1946, Bác Hồ ở và làm việc trên căn gác 2 nhà cụ Nguyễn Văn Dương, làng Vạn Phúc (Hà Đông).\n\nTại đây, trong hai ngày 18–19/12/1946, Hội nghị Ban Thường vụ Trung ương Đảng quyết định phát động toàn quốc kháng chiến. Cũng tại căn gác này, Bác viết Lời kêu gọi Toàn quốc kháng chiến.\n\n[ĐIỀN NỘI DUNG]",
+        "en": "From 3 to 19 December 1946, Uncle Hồ lived and worked in the upstairs room of Mr Nguyễn Văn Dương's house in Vạn Phúc Village (Hà Đông).\n\nHere, on 18–19 December 1946, the Standing Committee of the Party Central Committee decided to launch the nationwide resistance. In this same room, Uncle Hồ wrote the Appeal for National Resistance.\n\n[ĐIỀN NỘI DUNG]"
+      },
+      "journeyLead": {
+        "vi": "18 – 19/12/1946. Trên căn gác nhỏ ở làng Vạn Phúc, quyết định toàn quốc kháng chiến được đưa ra, và Lời kêu gọi được viết nên.",
+        "en": "18 – 19 Dec 1946. In a small upstairs room in Vạn Phúc, the decision to resist was made, and the Appeal was written."
+      },
+      "images": [
+        { "src": "", "caption": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" }, "source": "[ĐIỀN NỘI DUNG]", "aiGenerated": false }
+      ],
+      "youtube": "[ĐIỀN LINK]",
+      "pano360": [
+        { "src": "", "caption": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" }, "source": "[ĐIỀN NỘI DUNG]" }
+      ],
+      "podcast": "[ĐIỀN LINK]",
+      "thenNow": {
+        "then": { "src": "", "caption": { "vi": "", "en": "" }, "source": "" },
+        "now":  { "src": "", "caption": { "vi": "", "en": "" }, "source": "" }
+      },
+      "visit": {
+        "hours": { "vi": "[ĐIỀN NỘI DUNG]", "en": "[ĐIỀN NỘI DUNG]" },
+        "note":  { "vi": "", "en": "" }
+      },
+      "quiz": {
+        "question": { "vi": "Chủ tịch Hồ Chí Minh viết Lời kêu gọi Toàn quốc kháng chiến ở đâu?", "en": "Where did President Hồ Chí Minh write the Appeal for National Resistance?" },
+        "options": [
+          { "vi": "Căn gác 2 nhà cụ Nguyễn Văn Dương, làng Vạn Phúc", "en": "The upstairs room of Mr Nguyễn Văn Dương's house, Vạn Phúc" },
+          { "vi": "Hang Trầm, chùa Trầm", "en": "Trầm Cave, Trầm Pagoda" },
+          { "vi": "Bắc Bộ phủ", "en": "Bắc Bộ phủ" }
+        ],
+        "answer": 0
+      },
+      "sources": [
+        { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" }
+      ]
+    },
+
+    {
+      "id": "hang-tram",
+      "layer": "loi-keu-goi",
+      "featured": true,
+      "journeyOrder": 2,
+      "coords": "[ĐIỀN TỌA ĐỘ]",
+      "dateStart": "1946-12-20T06:00",
+      "dateEnd": "1946-12-20T06:00",
+      "timeLabel": { "vi": "6:00 sáng 20/12/1946", "en": "6:00 am, 20 Dec 1946" },
+      "name": { "vi": "Hang Trầm, chùa Trầm", "en": "Trầm Cave, Trầm Pagoda" },
+      "shortName": { "vi": "Hang Trầm", "en": "Trầm Cave" },
+      "address": { "vi": "Phụng Châu, Chương Mỹ, Hà Nội – [ĐIỀN NỘI DUNG]", "en": "Phụng Châu, Chương Mỹ, Hanoi – [ĐIỀN NỘI DUNG]" },
+      "summary": {
+        "vi": "Nơi Đài Tiếng nói Việt Nam phát đi Lời kêu gọi Toàn quốc kháng chiến lúc 6 giờ sáng 20/12/1946.",
+        "en": "Where the Voice of Vietnam broadcast the Appeal for National Resistance at 6 am on 20 December 1946."
+      },
+      "story": {
+        "vi": "Đêm 19/12/1946, Đài Tiếng nói Việt Nam sơ tán về hang Trầm, chùa Trầm (Phụng Châu, Chương Mỹ).\n\nLúc 6 giờ sáng ngày 20/12/1946, từ nơi đây, Lời kêu gọi Toàn quốc kháng chiến được phát đi.\n\n[ĐIỀN NỘI DUNG]",
+        "en": "On the night of 19 December 1946, the Voice of Vietnam radio station was evacuated to Trầm Cave at Trầm Pagoda (Phụng Châu, Chương Mỹ).\n\nAt 6 am on 20 December 1946, the Appeal for National Resistance was broadcast from here.\n\n[ĐIỀN NỘI DUNG]"
+      },
+      "journeyLead": {
+        "vi": "6 giờ sáng 20/12/1946. Từ lòng hang Trầm, Lời kêu gọi vang lên trên sóng Đài Tiếng nói Việt Nam.",
+        "en": "6 am, 20 Dec 1946. From inside Trầm Cave, the Appeal went out over the Voice of Vietnam."
+      },
+      "images": [],
+      "youtube": "[ĐIỀN LINK]",
+      "pano360": [],
+      "podcast": "[ĐIỀN LINK]",
+      "thenNow": {},
+      "visit": {
+        "hours": { "vi": "[ĐIỀN NỘI DUNG]", "en": "[ĐIỀN NỘI DUNG]" },
+        "note":  { "vi": "", "en": "" }
+      },
+      "quiz": {
+        "question": { "vi": "Lời kêu gọi Toàn quốc kháng chiến được phát đi từ hang Trầm vào lúc nào?", "en": "When was the Appeal broadcast from Trầm Cave?" },
+        "options": [
+          { "vi": "20 giờ 03 ngày 19/12/1946", "en": "8:03 pm, 19 Dec 1946" },
+          { "vi": "6 giờ sáng ngày 20/12/1946", "en": "6 am, 20 Dec 1946" },
+          { "vi": "Ngày 17/2/1947", "en": "17 Feb 1947" }
+        ],
+        "answer": 1
+      },
+      "sources": [
+        { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" }
+      ]
+    },
+
+    {
+      "id": "phao-dai-lang",
+      "layer": "hieu-lenh",
+      "featured": true,
+      "journeyOrder": 3,
+      "coords": "[ĐIỀN TỌA ĐỘ]",
+      "dateStart": "1946-12-19T20:03",
+      "dateEnd": "1946-12-19T20:03",
+      "timeLabel": { "vi": "20:03 ngày 19/12/1946", "en": "8:03 pm, 19 Dec 1946" },
+      "name": { "vi": "Pháo đài Láng", "en": "Láng Fort" },
+      "shortName": { "vi": "Pháo đài Láng", "en": "Láng Fort" },
+      "address": { "vi": "[ĐIỀN NỘI DUNG]", "en": "[ĐIỀN NỘI DUNG]" },
+      "summary": {
+        "vi": "Được cho là nơi bắn loạt pháo đầu tiên mở đầu cuộc kháng chiến ở Hà Nội.",
+        "en": "Believed to be where the first artillery salvo opening the resistance in Hanoi was fired."
+      },
+      "story": {
+        "vi": "Pháo đài Láng được cho là nơi bắn loạt pháo đầu tiên, mở đầu cuộc kháng chiến ở Hà Nội tối 19/12/1946.\n\n[ĐIỀN NỘI DUNG]",
+        "en": "Láng Fort is believed to be where the first artillery salvo was fired, opening the resistance in Hanoi on the evening of 19 December 1946.\n\n[ĐIỀN NỘI DUNG]"
+      },
+      "journeyLead": {
+        "vi": "20 giờ 03, 19/12/1946. Pháo đài Láng – nơi được cho là đã bắn loạt pháo đầu tiên mở đầu kháng chiến ở Hà Nội.",
+        "en": "8:03 pm, 19 Dec 1946. Láng Fort – believed to be where the first salvo of the resistance in Hanoi was fired."
+      },
+      "images": [],
+      "youtube": "[ĐIỀN LINK]",
+      "pano360": [],
+      "podcast": "[ĐIỀN LINK]",
+      "thenNow": {},
+      "visit": {
+        "hours": { "vi": "[ĐIỀN NỘI DUNG]", "en": "[ĐIỀN NỘI DUNG]" },
+        "note":  { "vi": "", "en": "" }
+      },
+      "quiz": {
+        "question": { "vi": "Pháo đài Láng được cho là nơi đã diễn ra sự kiện nào?", "en": "Láng Fort is believed to be where what happened?" },
+        "options": [
+          { "vi": "Phát đi Lời kêu gọi Toàn quốc kháng chiến", "en": "The Appeal was broadcast" },
+          { "vi": "Bắn loạt pháo đầu tiên mở đầu kháng chiến ở Hà Nội", "en": "The first salvo opening the resistance in Hanoi was fired" },
+          { "vi": "Đặt trụ sở Ban chỉ huy Trung đoàn Thủ đô", "en": "The Capital Regiment set up its command post" }
+        ],
+        "answer": 1
+      },
+      "sources": [
+        { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" }
+      ]
+    },
+
+    {
+      "id": "nha-may-dien-yen-phu",
+      "layer": "hieu-lenh",
+      "featured": false,
+      "coords": [21.0452629, 105.8442628],
+      "dateStart": "1946-12-19T20:03",
+      "dateEnd": "1946-12-19T20:03",
+      "timeLabel": { "vi": "20:03 ngày 19/12/1946", "en": "8:03 pm, 19 Dec 1946" },
+      "name": { "vi": "Nhà máy điện Yên Phụ", "en": "Yên Phụ Power Plant" },
+      "shortName": { "vi": "Nhà máy điện Yên Phụ", "en": "Yên Phụ Power Plant" },
+      "address": { "vi": "11 Cửa Bắc, phường Ba Đình, Hà Nội", "en": "11 Cửa Bắc Street, Ba Đình Ward, Hanoi" },
+      "summary": {
+        "vi": "Công nhân phá máy, tắt điện làm hiệu lệnh mở đầu kháng chiến.",
+        "en": "Workers disabled the machines and cut the power as the signal to begin the resistance."
+      },
+      "story": {
+        "vi": "Tối 19/12/1946, công nhân Nhà máy điện Yên Phụ phá máy, tắt điện làm hiệu lệnh. Ngày nay, sự kiện được ghi dấu bằng bức phù điêu trên phố Nguyễn Khắc Nhu.\n\nNhà máy do người Pháp khởi công từ năm 1925, vận hành từ đầu thập niên 1930 với công suất khoảng 22 MW, từng là xưởng phát điện lớn nhất miền Bắc. Suốt gần 60 năm, nhà máy giữ vai trò cung cấp điện cho Thủ đô và gắn với hai cuộc kháng chiến: từ việc công nhân phá máy cắt điện toàn thành phố đêm 19/12/1946, đến việc bám trụ giữ dòng điện dưới bom đạn giai đoạn 1965–1972.\n\nNhà máy ngừng hoạt động năm 1988. Khu đất lịch sử được gắn biển Di tích cách mạng kháng chiến và nay là trụ sở Tập đoàn Điện lực Việt Nam (EVN).",
+        "en": "On the evening of 19 December 1946, workers at the Yên Phụ Power Plant disabled the machines and cut the power as the signal. Today a relief on Nguyễn Khắc Nhu Street marks the event.\n\nBuilt by the French from 1925 and running from the early 1930s at about 22 MW, it was once the largest power station in northern Vietnam. For nearly 60 years it supplied the capital and was tied to two wars: from the workers who cut the city's power on the night of 19 December 1946, to the staff who kept the current flowing under bombing in 1965–1972.\n\nThe plant closed in 1988. The site now bears a revolutionary-relic plaque and houses the headquarters of Vietnam Electricity (EVN)."
+      },
+      "images": [
+        { "src": "assets/img/nha-may-dien-yen-phu/xua-1.jpg", "caption": { "vi": "Nhà máy điện Yên Phụ (ảnh tư liệu)", "en": "Yên Phụ Power Plant (archive photo)" }, "source": "Tạp chí Làng nghề Việt Nam", "aiGenerated": false },
+        { "src": "assets/img/nha-may-dien-yen-phu/nay-1.jpg", "caption": { "vi": "Khu đất nhà máy điện xưa ngày nay – trụ sở EVN", "en": "The former plant site today – EVN headquarters" }, "source": "Báo Quân đội Nhân dân", "aiGenerated": false }
+      ],
+      "youtube": "[ĐIỀN LINK]",
+      "pano360": [],
+      "podcast": "",
+      "thenNow": {
+        "then": { "src": "assets/img/nha-may-dien-yen-phu/xua-1.jpg", "caption": { "vi": "Nhà máy điện Yên Phụ (ảnh tư liệu)", "en": "Yên Phụ Power Plant (archive photo)" }, "source": "Tạp chí Làng nghề Việt Nam" },
+        "now": { "src": "assets/img/nha-may-dien-yen-phu/nay-1.jpg", "caption": { "vi": "Trụ sở EVN tại 11 Cửa Bắc", "en": "EVN headquarters at 11 Cửa Bắc" }, "source": "Báo Quân đội Nhân dân" }
+      },
+      "visit": {
+        "hours": { "vi": "Chưa có giờ tham quan công cộng cố định, không bán vé lẻ. Đây là khu trụ sở cơ quan, doanh nghiệp nên chủ yếu quan sát, tìm hiểu từ bên ngoài.", "en": "No fixed public opening hours or tickets. It is an office compound, so visitors mostly look from outside." },
+        "note": { "vi": "Gửi xe tại bãi xe hợp pháp gần khu vực. Nhà máy điện xưa đã ngừng phát điện và được xây dựng lại thành khu trụ sở ngành Điện từ năm 2014. Không tự ý đi vào khu vực làm việc, vận hành bên trong khi chưa có sự tiếp đón.", "en": "Park at a licensed lot nearby. The old plant stopped generating and was rebuilt as the power sector's headquarters from 2014. Do not enter working areas without an invitation." }
+      },
+      "quiz": {
+        "question": { "vi": "Công nhân Nhà máy điện Yên Phụ đã làm gì để tạo hiệu lệnh?", "en": "What did the Yên Phụ Power Plant workers do as the signal?" },
+        "options": [
+          { "vi": "Bắn pháo hiệu", "en": "Fired a flare" },
+          { "vi": "Phá máy, tắt điện", "en": "Disabled the machines and cut the power" },
+          { "vi": "Đánh trống", "en": "Beat a drum" }
+        ],
+        "answer": 1
+      },
+      "sources": [
+        { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" }
+      ]
+    },
+
+    {
+      "id": "bac-bo-phu",
+      "layer": "chien-truong",
+      "featured": false,
+      "coords": [21.0266616, 105.8553955],
+      "dateStart": "1946-12-19",
+      "dateEnd": "1946-12-19",
+      "timeLabel": { "vi": "Đêm 19/12/1946", "en": "Night of 19 Dec 1946" },
+      "name": { "vi": "Bắc Bộ phủ (nay là Nhà khách Chính phủ)", "en": "Bắc Bộ phủ (now the Government Guest House)" },
+      "shortName": { "vi": "Bắc Bộ phủ", "en": "Bắc Bộ phủ" },
+      "address": { "vi": "12 Ngô Quyền, Hà Nội", "en": "12 Ngô Quyền Street, Hanoi" },
+      "summary": {
+        "vi": "Bị tiến công đêm 19/12/1946; quyết tử quân ôm bom ba càng chặn xe tăng.",
+        "en": "Attacked on the night of 19 December 1946; suicide fighters carried pole charges to stop tanks."
+      },
+      "story": {
+        "vi": "Bắc Bộ phủ, nay là Nhà khách Chính phủ ở số 12 Ngô Quyền, bị tiến công đêm 19/12/1946. Tại đây, quyết tử quân ôm bom ba càng chặn xe tăng.\n\nCông trình kiến trúc tân cổ điển Pháp này khởi công năm 1918, vốn là Dinh Thống sứ Bắc Kỳ. Trong Cách mạng Tháng Tám (19/8/1945), nhân dân Thủ đô chiếm giữ tòa nhà; nơi đây trở thành trụ sở làm việc của Chủ tịch Hồ Chí Minh và Chính phủ lâm thời.\n\nSau trận chiến đấu kiên cường của Trung đoàn Thủ đô bảo vệ tòa nhà tháng 12/1946, công trình làm Nhà khách Chính phủ từ sau năm 1954, được xếp hạng di tích lịch sử cách mạng và được bàn giao làm Trụ sở làm việc Cơ quan Chủ tịch nước từ ngày 19/8/2025.",
+        "en": "Bắc Bộ phủ, now the Government Guest House at 12 Ngô Quyền, was attacked on the night of 19 December 1946. Here, suicide fighters carried three-pronged pole charges to stop tanks.\n\nThis French neoclassical building, begun in 1918, was the Residence of the Resident Superior of Tonkin. During the August Revolution (19 August 1945) the people of Hanoi took it over, and it became the office of President Hồ Chí Minh and the provisional government.\n\nAfter the Capital Regiment's stubborn defence of the building in December 1946, it served as the Government Guest House from 1954, was listed as a revolutionary historic site, and on 19 August 2025 was handed over as the office of the State President."
+      },
+      "images": [
+        { "src": "assets/img/bac-bo-phu/xua-1.jpg", "caption": { "vi": "Bắc Bộ phủ (ảnh tư liệu)", "en": "Bắc Bộ phủ (archive photo)" }, "source": "Báo Hà Nội Mới (hanoimoi.vn)", "aiGenerated": false },
+        { "src": "assets/img/bac-bo-phu/nay-1.jpg", "caption": { "vi": "Bắc Bộ phủ ngày nay", "en": "Bắc Bộ phủ today" }, "source": "Báo Lao Động", "aiGenerated": false }
+      ],
+      "youtube": "",
+      "pano360": [],
+      "podcast": "",
+      "thenNow": {
+        "then": { "src": "assets/img/bac-bo-phu/xua-1.jpg", "caption": { "vi": "Bắc Bộ phủ (ảnh tư liệu)", "en": "Bắc Bộ phủ (archive photo)" }, "source": "Báo Hà Nội Mới (hanoimoi.vn)" },
+        "now": { "src": "assets/img/bac-bo-phu/nay-1.jpg", "caption": { "vi": "Bắc Bộ phủ ngày nay", "en": "Bắc Bộ phủ today" }, "source": "Báo Lao Động" }
+      },
+      "visit": {
+        "hours": { "vi": "Các ngày trong tuần, thường từ 8h00 – 11h30 và 13h30 – 17h00. Không có vé tham quan thông thường.", "en": "Weekdays, usually 8:00 – 11:30 and 13:30 – 17:00. No regular admission tickets." },
+        "note": { "vi": "Gửi xe tại các điểm trông giữ xe hợp pháp quanh khu vực hồ Hoàn Kiếm. Hiện là cơ quan nhà nước, chủ yếu quan sát kiến trúc bên ngoài. Địa điểm gắn với sự kiện giành chính quyền ngày 19/8/1945.", "en": "Park at licensed lots around Hoàn Kiếm Lake. It is a state office, so visitors mainly view the architecture from outside. The site is linked to the seizure of power on 19 August 1945." }
+      },
+      "quiz": {
+        "question": { "vi": "Bắc Bộ phủ ngày nay là công trình nào?", "en": "What is Bắc Bộ phủ today?" },
+        "options": [
+          { "vi": "Nhà khách Chính phủ", "en": "The Government Guest House" },
+          { "vi": "Rạp Hồng Hà", "en": "Hồng Hà Cinema" },
+          { "vi": "Trường Trưng Vương", "en": "Trưng Vương School" }
+        ],
+        "answer": 0
+      },
+      "sources": [
+        { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" }
+      ]
+    },
+
+    {
+      "id": "rap-hong-ha",
+      "layer": "chien-truong",
+      "featured": false,
+      "coords": [21.0314918, 105.8470702],
+      "dateStart": "1946-12-20",
+      "dateEnd": "1946-12-22",
+      "timeLabel": { "vi": "20 – 22/12/1946", "en": "20 – 22 Dec 1946" },
+      "name": { "vi": "Rạp Hồng Hà (trước là rạp Olympia)", "en": "Hồng Hà Cinema (formerly Olympia)" },
+      "shortName": { "vi": "Rạp Hồng Hà", "en": "Hồng Hà Cinema" },
+      "address": { "vi": "51 Đường Thành, phường Hoàn Kiếm, Hà Nội", "en": "51 Đường Thành Street, Hoàn Kiếm Ward, Hanoi" },
+      "summary": {
+        "vi": "Nơi diễn ra chiến đấu từ ngày 20 đến 22/12/1946.",
+        "en": "Scene of fighting from 20 to 22 December 1946."
+      },
+      "story": {
+        "vi": "Rạp Hồng Hà, trước kia là rạp Olympia, trên phố Đường Thành là nơi diễn ra chiến đấu trong các ngày 20–22/12/1946.\n\nCông trình được xây dựng từ năm 1936 dưới thời Pháp thuộc với tên ban đầu là rạp Olympia (Ciro's), chính thức mang tên Hồng Hà sau ngày Tiếp quản Thủ đô năm 1954. Rạp có sức chứa gần 400 chỗ ngồi; ngày nay là trụ sở biểu diễn chính của Nhà hát Tuồng Việt Nam, nơi chuyên công diễn nghệ thuật tuồng truyền thống và các chương trình sân khấu đương đại.",
+        "en": "Hồng Hà Cinema, formerly the Olympia, on Đường Thành Street saw fighting on 20–22 December 1946.\n\nBuilt in 1936 under French rule as the Olympia (Ciro's), it took the name Hồng Hà after the liberation of the capital in 1954. With nearly 400 seats, it is now the main stage of the Vietnam Tuồng Theatre, staging classical tuồng opera and contemporary shows."
+      },
+      "images": [
+        { "src": "assets/img/rap-hong-ha/xua-1.jpg", "caption": { "vi": "Rạp Olympia trên phố Đường Thành (ảnh tư liệu)", "en": "The Olympia on Đường Thành Street (archive photo)" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false },
+        { "src": "assets/img/rap-hong-ha/nay-1.jpg", "caption": { "vi": "Rạp Hồng Hà ngày nay", "en": "Hồng Hà Cinema today" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false }
+      ],
+      "youtube": "", "pano360": [], "podcast": "",
+      "thenNow": {
+        "then": { "src": "assets/img/rap-hong-ha/xua-1.jpg", "caption": { "vi": "Rạp Olympia (ảnh tư liệu)", "en": "The Olympia (archive photo)" }, "source": "[ĐIỀN NGUỒN]" },
+        "now": { "src": "assets/img/rap-hong-ha/nay-1.jpg", "caption": { "vi": "Rạp Hồng Hà ngày nay", "en": "Hồng Hà Cinema today" }, "source": "[ĐIỀN NGUỒN]" }
+      },
+      "visit": {
+        "hours": { "vi": "Ban ngày 9:00 – 18:00: mở khu vực sảnh và không gian trưng bày văn hóa của Nhà hát Tuồng Việt Nam. Không có vé tham quan di tích riêng; xem biểu diễn cần mua vé.", "en": "Daytime 9:00 – 18:00: the lobby and the Vietnam Tuồng Theatre's exhibition space are open. No separate heritage ticket; performances need a ticket." },
+        "note": { "vi": "Gửi xe tại các bãi xe gần khu vực Đường Thành. Có thể liên hệ Nhà hát Tuồng Việt Nam trước khi đến.", "en": "Park near Đường Thành Street. You can contact the Vietnam Tuồng Theatre before visiting." }
+      },
+      "quiz": {
+        "question": { "vi": "Rạp Hồng Hà trước đây có tên là gì?", "en": "What was Hồng Hà Cinema formerly called?" },
+        "options": [
+          { "vi": "Rạp Olympia", "en": "The Olympia" },
+          { "vi": "Rạp Đường Thành", "en": "Đường Thành Cinema" },
+          { "vi": "Rạp Hàng Bạc", "en": "Hàng Bạc Cinema" }
+        ],
+        "answer": 0
+      },
+      "sources": [ { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" } ]
+    },
+
+    {
+      "id": "truong-trung-vuong",
+      "layer": "chien-truong",
+      "featured": false,
+      "coords": [21.0233484, 105.8521863],
+      "dateStart": "1946-12-21",
+      "dateEnd": "1946-12-21",
+      "timeLabel": { "vi": "21/12/1946", "en": "21 Dec 1946" },
+      "name": { "vi": "Trường Trưng Vương", "en": "Trưng Vương School" },
+      "shortName": { "vi": "Trường Trưng Vương", "en": "Trưng Vương School" },
+      "address": { "vi": "26 Hàng Bài, phường Hoàn Kiếm, Hà Nội", "en": "26 Hàng Bài Street, Hoàn Kiếm Ward, Hanoi" },
+      "summary": {
+        "vi": "Chiến đấu bảo vệ trụ sở Bộ Quốc phòng ngày 21/12/1946.",
+        "en": "Fighting to defend the Ministry of Defence headquarters on 21 December 1946."
+      },
+      "story": {
+        "vi": "Ngày 21/12/1946, tại trường Trưng Vương đã diễn ra trận chiến đấu bảo vệ trụ sở Bộ Quốc phòng.\n\nTrường được thành lập năm 1917 với tiền thân là Trường Nữ sinh Đồng Khánh, nổi bật với kiến trúc Pháp cổ kính cùng dấu tích phù điêu huy hiệu thành phố Hà Nội xưa còn lưu giữ trên mái tòa nhà hiệu bộ. Năm 1946, nơi đây là trụ sở của Bộ Quốc phòng; trường 5 lần vinh dự đón Chủ tịch Hồ Chí Minh về thăm và chính thức mang tên Trưng Vương từ năm 1948. Ngày nay, Trường THCS Trưng Vương vẫn là một trong những ngôi trường hàng đầu của Thủ đô.",
+        "en": "On 21 December 1946, fighting took place at Trưng Vương School to defend the Ministry of Defence headquarters.\n\nFounded in 1917 as the Đồng Khánh Girls' School, it is known for its old French architecture, with the former Hanoi city emblem still carved on the roof of the main building. In 1946 it housed the Ministry of Defence; President Hồ Chí Minh visited the school five times, and it has been named Trưng Vương since 1948. Today Trưng Vương Lower Secondary School remains one of the capital's leading schools."
+      },
+      "images": [
+        { "src": "assets/img/truong-trung-vuong/nay-1.jpg", "caption": { "vi": "Trường THCS Trưng Vương ngày nay", "en": "Trưng Vương School today" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false }
+      ],
+      "youtube": "", "pano360": [], "podcast": "", "thenNow": {},
+      "visit": {
+        "hours": { "vi": "Trường học đang hoạt động (Thứ Hai – Thứ Bảy, khoảng 7:15 – 17:00); không có khung giờ tham quan tự do cho khách vãng lai, không có vé tham quan.", "en": "A working school (Monday – Saturday, about 7:15 – 17:00); no open visiting hours for walk-in visitors and no tickets." },
+        "note": { "vi": "Gửi xe tại các điểm trông giữ xe hợp pháp gần khu vực. Chủ yếu tham quan bên ngoài; cần xin phép nếu muốn vào bên trong.", "en": "Park at licensed lots nearby. Mostly viewed from outside; ask permission to go in." }
+      },
+      "quiz": {
+        "question": { "vi": "Trận chiến đấu ở trường Trưng Vương ngày 21/12/1946 nhằm bảo vệ trụ sở nào?", "en": "The fight at Trưng Vương School on 21 Dec 1946 defended which headquarters?" },
+        "options": [
+          { "vi": "Bộ Quốc phòng", "en": "The Ministry of Defence" },
+          { "vi": "Đài Tiếng nói Việt Nam", "en": "The Voice of Vietnam" },
+          { "vi": "Nhà máy điện Yên Phụ", "en": "Yên Phụ Power Plant" }
+        ],
+        "answer": 0
+      },
+      "sources": [ { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" } ]
+    },
+
+    {
+      "id": "so-18-nguyen-du",
+      "layer": "chien-truong",
+      "featured": false,
+      "coords": [21.0185977, 105.8507282],
+      "dateStart": "1946-12-23",
+      "dateEnd": "1946-12-23",
+      "timeLabel": { "vi": "23/12/1946", "en": "23 Dec 1946" },
+      "name": { "vi": "Số 18 Nguyễn Du", "en": "No. 18 Nguyễn Du Street" },
+      "shortName": { "vi": "18 Nguyễn Du", "en": "18 Nguyễn Du" },
+      "address": { "vi": "18 Nguyễn Du, phường Cửa Nam, Hà Nội", "en": "18 Nguyễn Du Street, Cửa Nam Ward, Hanoi" },
+      "summary": {
+        "vi": "Nơi Trung đội trưởng Nguyễn Văn Thiềng (Trần Thành) hy sinh ngày 23/12/1946.",
+        "en": "Where platoon leader Nguyễn Văn Thiềng (Trần Thành) fell on 23 December 1946."
+      },
+      "story": {
+        "vi": "Ngày 23/12/1946, Trung đội trưởng Nguyễn Văn Thiềng (Trần Thành) hy sinh tại số 18 Nguyễn Du.\n\n[ĐIỀN NỘI DUNG]",
+        "en": "On 23 December 1946, platoon leader Nguyễn Văn Thiềng (Trần Thành) fell at No. 18 Nguyễn Du.\n\n[ĐIỀN NỘI DUNG]"
+      },
+      "images": [
+        { "src": "assets/img/so-18-nguyen-du/xua-nay-1.webp", "caption": { "vi": "Số 18 Nguyễn Du xưa (trên) và nay (dưới)", "en": "18 Nguyễn Du then (top) and now (bottom)" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false }
+      ],
+      "youtube": "", "pano360": [], "podcast": "", "thenNow": {},
+      "visit": {
+        "hours": { "vi": "Không mở cửa tham quan đại chúng; hiện là trụ sở cơ quan nên chỉ quan sát mặt tiền từ bên ngoài. Không có vé tham quan.", "en": "Not open to the public; it is an office building, so view the facade from outside. No tickets." },
+        "note": { "vi": "Gửi xe tại các điểm trông giữ xe hợp pháp gần khu vực.", "en": "Park at licensed lots nearby." }
+      },
+      "quiz": {
+        "question": { "vi": "Ai đã hy sinh tại số 18 Nguyễn Du ngày 23/12/1946?", "en": "Who fell at 18 Nguyễn Du on 23 Dec 1946?" },
+        "options": [
+          { "vi": "Cụ Nguyễn Văn Dương", "en": "Mr Nguyễn Văn Dương" },
+          { "vi": "Trung đội trưởng Nguyễn Văn Thiềng (Trần Thành)", "en": "Platoon leader Nguyễn Văn Thiềng (Trần Thành)" },
+          { "vi": "Một công nhân nhà máy điện Yên Phụ", "en": "A Yên Phụ power plant worker" }
+        ],
+        "answer": 1
+      },
+      "sources": [ { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" } ]
+    },
+
+    {
+      "id": "o-cau-den",
+      "layer": "chien-truong",
+      "featured": false,
+      "coords": [21.0045692, 105.8517578],
+      "dateStart": "1946-12-25",
+      "dateEnd": "1947-01-15",
+      "timeLabel": { "vi": "25/12/1946 – 15/1/1947", "en": "25 Dec 1946 – 15 Jan 1947" },
+      "name": { "vi": "Ô Cầu Dền", "en": "Ô Cầu Dền Gate" },
+      "shortName": { "vi": "Ô Cầu Dền", "en": "Ô Cầu Dền" },
+      "address": { "vi": "Ngã tư Phố Huế – Bạch Mai – Đại Cồ Việt – Trần Khát Chân, Hà Nội", "en": "Junction of Phố Huế, Bạch Mai, Đại Cồ Việt and Trần Khát Chân, Hanoi" },
+      "summary": {
+        "vi": "Chiến lũy giữ chân địch 21 ngày, từ 25/12/1946 đến 15/1/1947.",
+        "en": "A barricade that held the enemy for 21 days, 25 Dec 1946 – 15 Jan 1947."
+      },
+      "story": {
+        "en": "The Ô Cầu Dền barricade held the enemy for 21 days, from 25 December 1946 to 15 January 1947.\n\nÔ Cầu Dền (formal name Yên Ninh) was one of the five famous gates of old Thăng Long, the southern entrance on the Thiên Lý road linking the capital with the southern provinces. It is tied to many chapters of Hanoi's history, such as the Ô Cầu Dền barricade during the 1946 National Resistance and the welcome given to the liberation troops entering the capital on 10 October 1954.\n\nThe walls and gate are gone, but Ô Cầu Dền is now a major junction of four streets (Phố Huế, Bạch Mai, Đại Cồ Việt, Trần Khát Chân), and a memorial stele to the Ô Cầu Dền barricade stands at the start of Đại Cồ Việt Street.",
+        "vi": "Chiến lũy Ô Cầu Dền đã giữ chân địch 21 ngày, từ 25/12/1946 đến 15/1/1947.\n\nÔ Cầu Dền (tên chữ là Yên Ninh) là một trong năm cửa ô nổi tiếng của kinh thành Thăng Long xưa, giữ vai trò cửa ngõ phía Nam trên con đường Thiên lý nối kinh đô với các trấn phía Nam. Nơi đây gắn với nhiều trang sử của Hà Nội như chiến lũy Ô Cầu Dền trong Toàn quốc kháng chiến năm 1946 và sự kiện đón đoàn quân giải phóng tiến về tiếp quản Thủ đô ngày 10/10/1954.\n\nNgày nay, dù thành lũy và cổng ô xưa không còn, Ô Cầu Dền là nút giao thông nối bốn tuyến phố lớn (Phố Huế, Bạch Mai, Đại Cồ Việt, Trần Khát Chân) và vẫn lưu dấu lịch sử qua tấm bia tưởng niệm Chiến lũy Ô Cầu Dền ngay đầu phố Đại Cồ Việt."
+      },
+      "images": [
+        { "src": "assets/img/o-cau-den/xua-1.jpg", "caption": { "vi": "Cổng Ô Cầu Dền xưa (ảnh tư liệu)", "en": "The old Ô Cầu Dền gate (archive photo)" }, "source": "VinWonders (vinwonders.com)", "aiGenerated": false },
+        { "src": "assets/img/o-cau-den/nay-1.jpg", "caption": { "vi": "Nút giao Ô Cầu Dền ngày nay", "en": "The Ô Cầu Dền junction today" }, "source": "VinWonders (vinwonders.com)", "aiGenerated": false }
+      ],
+      "youtube": "", "pano360": [], "podcast": "",
+      "thenNow": {
+        "then": { "src": "assets/img/o-cau-den/xua-1.jpg", "caption": { "vi": "Cổng Ô Cầu Dền xưa", "en": "The old gate" }, "source": "VinWonders (vinwonders.com)" },
+        "now": { "src": "assets/img/o-cau-den/nay-1.jpg", "caption": { "vi": "Nút giao Ô Cầu Dền ngày nay", "en": "The junction today" }, "source": "VinWonders (vinwonders.com)" }
+      },
+      "visit": {
+        "hours": { "vi": "Mở 24/24 giờ (nút giao thông công cộng ngoài trời). Miễn phí.", "en": "Open 24 hours (an outdoor public junction). Free." },
+        "note": { "vi": "Có thể gửi xe tại các điểm trông giữ xe quanh khu vực. Cổng ô xưa không còn nguyên vẹn. Chú ý an toàn giao thông khi tham quan và chụp ảnh.", "en": "Parking is available nearby. The old gate no longer stands. Mind the traffic when visiting and taking photos." }
+      },
+      "quiz": {
+        "question": { "vi": "Chiến lũy Ô Cầu Dền giữ chân địch bao nhiêu ngày?", "en": "For how many days did the Ô Cầu Dền barricade hold the enemy?" },
+        "options": [
+          { "vi": "7 ngày", "en": "7 days" },
+          { "vi": "21 ngày", "en": "21 days" },
+          { "vi": "60 ngày", "en": "60 days" }
+        ],
+        "answer": 1
+      },
+      "sources": [ { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" } ]
+    },
+
+    {
+      "id": "hang-dau-tap-kich",
+      "layer": "chien-truong",
+      "featured": false,
+      "coords": [21.040056, 105.8464835],
+      "dateStart": "1946-12-19",
+      "dateEnd": "1946-12-29",
+      "timeLabel": { "vi": "19 – 29/12/1946", "en": "19 – 29 Dec 1946" },
+      "name": { "vi": "Hàng Đậu – trận tập kích", "en": "Hàng Đậu – the raids" },
+      "shortName": { "vi": "Hàng Đậu", "en": "Hàng Đậu" },
+      "address": { "vi": "Vườn hoa Vạn Xuân, khu vực phố Hàng Đậu – Hàng Bún, Hà Nội", "en": "Vạn Xuân flower garden, Hàng Đậu – Hàng Bún area, Hanoi" },
+      "summary": {
+        "vi": "Nơi diễn ra trận tập kích trong các ngày 19–29/12/1946.",
+        "en": "Site of raids between 19 and 29 December 1946."
+      },
+      "story": {
+        "vi": "Trong các ngày 19–29/12/1946, tại khu vực Hàng Đậu đã diễn ra trận tập kích.\n\nPhố Hàng Đậu dài 272 m, bắt đầu từ đê Yên Phụ đến ngã sáu Hàng Than – Hàng Đậu – Hàng Giấy – Hàng Cót – Phan Đình Phùng – Quán Thánh. Thế kỷ 19, thời Nguyễn, phố được coi là ranh giới hai khu Cửa Bắc và Cửa Đông. Đầu phố giáp chân đê xưa kia có cửa ô Phúc Lâm, người dân vẫn gọi là cửa ô Hàng Đậu; cửa ô này đã bị dỡ khi xây dốc gạch lên cầu Long Biên.\n\n[ĐIỀN NỘI DUNG: diễn biến trận tập kích]",
+        "en": "Between 19 and 29 December 1946, raids took place in the Hàng Đậu area.\n\nHàng Đậu Street is 272 m long, running from the Yên Phụ dyke to the six-way junction of Hàng Than, Hàng Đậu, Hàng Giấy, Hàng Cót, Phan Đình Phùng and Quán Thánh. In the 19th century, under the Nguyễn, it marked the boundary between the Cửa Bắc and Cửa Đông quarters. Where it met the dyke stood the Phúc Lâm gate, known locally as the Hàng Đậu gate; it was pulled down when the brick ramp to Long Biên Bridge was built.\n\n[ĐIỀN NỘI DUNG]"
+      },
+      "images": [
+        { "src": "assets/img/hang-dau-tap-kich/xua-1.jpg", "caption": { "vi": "Tháp nước Hàng Đậu (ảnh tư liệu)", "en": "Hàng Đậu water tower (archive photo)" }, "source": "Cafef.vn", "aiGenerated": false },
+        { "src": "assets/img/hang-dau-tap-kich/nay-1.jpg", "caption": { "vi": "Tháp nước Hàng Đậu ngày nay", "en": "Hàng Đậu water tower today" }, "source": "Báo Lao Động Thủ Đô", "aiGenerated": false }
+      ],
+      "youtube": "", "pano360": [], "podcast": "",
+      "thenNow": {
+        "then": { "src": "assets/img/hang-dau-tap-kich/xua-1.jpg", "caption": { "vi": "Tháp nước Hàng Đậu (ảnh tư liệu)", "en": "Hàng Đậu water tower (archive photo)" }, "source": "Cafef.vn" },
+        "now": { "src": "assets/img/hang-dau-tap-kich/nay-1.jpg", "caption": { "vi": "Tháp nước Hàng Đậu ngày nay", "en": "Hàng Đậu water tower today" }, "source": "Báo Lao Động Thủ Đô" }
+      },
+      "visit": {
+        "hours": { "vi": "Mở 24/24 giờ (vườn hoa công cộng ngoài trời, không rào chắn ban đêm). Miễn phí.", "en": "Open 24 hours (an outdoor public garden, not fenced at night). Free." },
+        "note": { "vi": "Gửi xe tại các điểm trông giữ xe hợp pháp xung quanh. Khu vực có tượng đài \"Quyết tử để Tổ quốc quyết sinh\" – không nhầm với tượng đài Cảm tử bên hồ Hoàn Kiếm.", "en": "Park at licensed lots nearby. The garden holds the \"Determined to die so the Fatherland may live\" monument – not to be confused with the monument by Hoàn Kiếm Lake." }
+      },
+      "quiz": {
+        "question": { "vi": "Trận tập kích ở Hàng Đậu diễn ra trong khoảng thời gian nào?", "en": "When did the Hàng Đậu raids take place?" },
+        "options": [
+          { "vi": "19–29/12/1946", "en": "19–29 Dec 1946" },
+          { "vi": "11–13/2/1947", "en": "11–13 Feb 1947" },
+          { "vi": "3–19/12/1946", "en": "3–19 Dec 1946" }
+        ],
+        "answer": 0
+      },
+      "sources": [
+        { "title": "Báo Lao Động Thủ Đô (laodongthudo.vn) – bài về phố Hàng Đậu", "url": "[ĐIỀN LINK]" },
+        { "title": "[ĐIỀN NỘI DUNG: nguồn về trận tập kích]", "url": "[ĐIỀN LINK]" }
+      ]
+    },
+
+    {
+      "id": "pho-hang-bai",
+      "layer": "chien-truong",
+      "featured": false,
+      "coords": [21.0226972, 105.8526074],
+      "dateStart": "[ĐIỀN NGÀY]",
+      "dateEnd": "[ĐIỀN NGÀY]",
+      "timeLabel": { "vi": "[ĐIỀN NỘI DUNG]", "en": "[ĐIỀN NỘI DUNG]" },
+      "name": { "vi": "Phố Hàng Bài – chiến lũy", "en": "Hàng Bài Street – barricades" },
+      "shortName": { "vi": "Phố Hàng Bài", "en": "Hàng Bài Street" },
+      "address": { "vi": "Phố Hàng Bài, từ khu vực Tràng Tiền đến ngã tư Hàng Bài – Trần Hưng Đạo, Hà Nội", "en": "Hàng Bài Street, from Tràng Tiền to the Hàng Bài – Trần Hưng Đạo junction, Hanoi" },
+      "summary": {
+        "vi": "Nơi nhân dân và bộ đội dựng chiến lũy.",
+        "en": "Where the people and soldiers built barricades."
+      },
+      "story": {
+        "vi": "Trên phố Hàng Bài, nhân dân và bộ đội đã dựng chiến lũy. Đây là địa bàn từng diễn ra hoạt động lập chiến lũy, dựng rào chắn và chiến đấu chống quân Pháp trong những ngày đầu Toàn quốc kháng chiến.\n\nPhố Hàng Bài dài khoảng 640 m, chạy từ góc Đông Nam hồ Hoàn Kiếm (ngã tư Tràng Tiền – Hàng Khay) đến ngã tư Trần Hưng Đạo – Phố Huế. Tên gọi \"Hàng Bài\" bắt nguồn từ nghề in và bán các loại bài lá truyền thống (tam cúc, tổ tôm) thời Nguyễn. Cuối thế kỷ 19, người Pháp quy hoạch phố thành Đại lộ Đồng Khánh; sau năm 1945, phố lấy lại tên cũ. Ngày nay, Hàng Bài là trục giao thông và không gian đi bộ cuối tuần, có nhiều công trình gắn với lịch sử – văn hóa Thủ đô như Tràng Tiền Plaza (Bách hóa Tổng hợp xưa) và rạp Tháng Tám.",
+        "en": "On Hàng Bài Street, the people and soldiers built barricades. In the first days of the National Resistance, the street saw barricades, roadblocks and fighting against French troops.\n\nHàng Bài is about 640 m long, running from the south-east corner of Hoàn Kiếm Lake (the Tràng Tiền – Hàng Khay junction) to the Trần Hưng Đạo – Phố Huế junction. Its name comes from the printing and selling of traditional playing cards (tam cúc, tổ tôm) under the Nguyễn. In the late 19th century the French laid it out as Boulevard Đồng Khánh; after 1945 it took back its old name. Today it is a main road and a weekend walking space, home to landmarks such as Tràng Tiền Plaza (the former state department store) and Tháng Tám Cinema."
+      },
+      "images": [
+        { "src": "assets/img/pho-hang-bai/xua-1.jpg", "caption": { "vi": "Đại lộ Đồng Khánh (nay là phố Hàng Bài), bưu ảnh thời Pháp", "en": "Boulevard Đồng Khánh (now Hàng Bài Street), French-era postcard" }, "source": "Báo Lao Động Thủ Đô", "aiGenerated": false },
+        { "src": "assets/img/pho-hang-bai/nay-1.jpg", "caption": { "vi": "Phố Hàng Bài ngày nay", "en": "Hàng Bài Street today" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false }
+      ],
+      "youtube": "", "pano360": [], "podcast": "",
+      "thenNow": {
+        "then": { "src": "assets/img/pho-hang-bai/xua-1.jpg", "caption": { "vi": "Đại lộ Đồng Khánh thời Pháp", "en": "Boulevard Đồng Khánh, French era" }, "source": "Báo Lao Động Thủ Đô" },
+        "now": { "src": "assets/img/pho-hang-bai/nay-1.jpg", "caption": { "vi": "Phố Hàng Bài ngày nay", "en": "Hàng Bài Street today" }, "source": "[ĐIỀN NGUỒN]" }
+      },
+      "visit": {
+        "hours": { "vi": "Lưu thông 24/24 giờ (tuyến phố công cộng; đoạn đầu phố giáp hồ Hoàn Kiếm nằm trong không gian đi bộ cuối tuần). Miễn phí.", "en": "Open 24 hours (a public street; the end near Hoàn Kiếm Lake is part of the weekend walking zone). Free." },
+        "note": { "vi": "Gửi xe tại các điểm trông giữ xe hợp pháp gần khu vực.", "en": "Park at licensed lots nearby." }
+      },
+      "quiz": {
+        "question": { "vi": "Ai đã dựng chiến lũy trên phố Hàng Bài?", "en": "Who built the barricades on Hàng Bài Street?" },
+        "options": [
+          { "vi": "Nhân dân và bộ đội", "en": "The people and soldiers" },
+          { "vi": "Chỉ có công nhân nhà máy điện", "en": "Only power plant workers" },
+          { "vi": "Không ai cả", "en": "Nobody" }
+        ],
+        "answer": 0
+      },
+      "sources": [ { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" } ]
+    },
+
+    {
+      "id": "pho-mai-hac-de",
+      "layer": "chien-truong",
+      "featured": false,
+      "coords": [21.0135234, 105.851064],
+      "dateStart": "[ĐIỀN NGÀY]",
+      "dateEnd": "[ĐIỀN NGÀY]",
+      "timeLabel": { "vi": "[ĐIỀN NỘI DUNG]", "en": "[ĐIỀN NỘI DUNG]" },
+      "name": { "vi": "Phố Mai Hắc Đế – chiến lũy", "en": "Mai Hắc Đế Street – barricades" },
+      "shortName": { "vi": "Phố Mai Hắc Đế", "en": "Mai Hắc Đế Street" },
+      "address": { "vi": "Phố Mai Hắc Đế, phường Hai Bà Trưng, Hà Nội", "en": "Mai Hắc Đế Street, Hai Bà Trưng Ward, Hanoi" },
+      "summary": {
+        "vi": "Nơi nhân dân và bộ đội dựng chiến lũy.",
+        "en": "Where the people and soldiers built barricades."
+      },
+      "story": {
+        "vi": "Trên phố Mai Hắc Đế, nhân dân và bộ đội đã dựng chiến lũy. Đây là địa bàn ghi dấu những trận chiến của nhân dân Thủ đô trong cuộc kháng chiến năm 1946.\n\nPhố Mai Hắc Đế dài khoảng 840 m ở trung tâm phía Nam Hà Nội, chạy song song giữa hai trục đường lớn Bà Triệu và Phố Huế, nối từ phố Trần Nhân Tông đến phố Lê Đại Hành. Phố hình thành trên đất hai thôn cổ Giáo Phường và Phúc Lâm Tiêu; thời Pháp thuộc mang tên Sa-rông (Rue Charron), năm 1945 đổi thành phố Lê Bình và chính thức mang tên anh hùng dân tộc Mai Hắc Đế từ năm 1949. Ngày nay, đây là khu phố giao thương sôi động, nổi tiếng với ẩm thực lâu đời của người Hà Nội.",
+        "en": "On Mai Hắc Đế Street, the people and soldiers built barricades. The street saw fighting by the people of the capital during the 1946 resistance.\n\nAbout 840 m long in southern central Hanoi, Mai Hắc Đế runs parallel to Bà Triệu Street and Phố Huế, from Trần Nhân Tông Street to Lê Đại Hành Street. It grew on the land of two old hamlets, Giáo Phường and Phúc Lâm Tiêu; under French rule it was Rue Charron, in 1945 it became Lê Bình Street, and since 1949 it has carried the name of the national hero Mai Hắc Đế. Today it is a busy trading street, famous for long-standing Hanoi food."
+      },
+      "images": [
+        { "src": "assets/img/pho-mai-hac-de/xua-1.jpg", "caption": { "vi": "Phố Mai Hắc Đế xưa (ảnh tư liệu)", "en": "Mai Hắc Đế Street in the past (archive photo)" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false },
+        { "src": "assets/img/pho-mai-hac-de/nay-1.jpg", "caption": { "vi": "Phố Mai Hắc Đế ngày nay", "en": "Mai Hắc Đế Street today" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false }
+      ],
+      "youtube": "", "pano360": [], "podcast": "",
+      "thenNow": {
+        "then": { "src": "assets/img/pho-mai-hac-de/xua-1.jpg", "caption": { "vi": "Phố Mai Hắc Đế xưa", "en": "Mai Hắc Đế Street in the past" }, "source": "[ĐIỀN NGUỒN]" },
+        "now": { "src": "assets/img/pho-mai-hac-de/nay-1.jpg", "caption": { "vi": "Phố Mai Hắc Đế ngày nay", "en": "Mai Hắc Đế Street today" }, "source": "[ĐIỀN NGUỒN]" }
+      },
+      "visit": {
+        "hours": { "vi": "Tuyến phố công cộng, không có giờ mở cửa hay quầy vé riêng. Miễn phí.", "en": "A public street with no opening hours or ticket office. Free." },
+        "note": { "vi": "Gửi xe tại các điểm trông giữ xe hợp pháp gần khu vực.", "en": "Park at licensed lots nearby." }
+      },
+      "quiz": {
+        "question": { "vi": "Chiến lũy trên phố Mai Hắc Đế là của ai?", "en": "Whose barricades stood on Mai Hắc Đế Street?" },
+        "options": [
+          { "vi": "Của quân địch", "en": "The enemy's" },
+          { "vi": "Của nhân dân và bộ đội", "en": "The people's and soldiers'" },
+          { "vi": "Của Đài Tiếng nói Việt Nam", "en": "The Voice of Vietnam's" }
+        ],
+        "answer": 1
+      },
+      "sources": [ { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" } ]
+    },
+
+    {
+      "id": "cho-dong-xuan",
+      "layer": "chien-truong",
+      "featured": false,
+      "coords": [21.0381434, 105.8500387],
+      "dateStart": "1947-02-11",
+      "dateEnd": "1947-02-13",
+      "timeLabel": { "vi": "11 – 13/2/1947", "en": "11 – 13 Feb 1947" },
+      "name": { "vi": "Chợ Đồng Xuân", "en": "Đồng Xuân Market" },
+      "shortName": { "vi": "Chợ Đồng Xuân", "en": "Đồng Xuân Market" },
+      "address": { "vi": "1A Cầu Đông, phường Hoàn Kiếm, Hà Nội", "en": "1A Cầu Đông Street, Hoàn Kiếm Ward, Hanoi" },
+      "summary": {
+        "vi": "Bị ném bom trong các ngày 11–13/2/1947.",
+        "en": "Bombed on 11–13 February 1947."
+      },
+      "story": {
+        "vi": "Trong các ngày 11–13/2/1947, chợ Đồng Xuân bị ném bom.\n\nChợ Đồng Xuân là ngôi chợ lớn nhất và lâu đời bậc nhất khu phố cổ Hà Nội, được chính quyền Pháp xây dựng năm 1889 sau khi lấp sông Tô Lịch và hợp nhất các chợ cũ quanh vùng. Công trình nổi bật với mặt tiền gồm 5 vòm cuốn đặc trưng theo phong cách Pháp. Trải qua biến cố chiến tranh năm 1947 và vụ hỏa hoạn lớn năm 1994, chợ được xây dựng lại theo hướng hiện đại với quy mô 3 tầng nhưng vẫn giữ nét kiến trúc vòm cổ điển phía trước, tiếp tục là trung tâm giao thương, chợ đầu mối sầm uất hàng đầu của Thủ đô và miền Bắc.",
+        "en": "On 11–13 February 1947, Đồng Xuân Market was bombed.\n\nĐồng Xuân is the largest and one of the oldest markets in Hanoi's Old Quarter, built by the French authorities in 1889 after the Tô Lịch River was filled in and the old local markets were merged. Its facade has five distinctive French-style arches. After the war of 1947 and a big fire in 1994, it was rebuilt as a modern three-storey market that keeps the classic arched front, and it remains one of the busiest wholesale markets in the capital and northern Vietnam."
+      },
+      "images": [
+        { "src": "assets/img/cho-dong-xuan/xua-1.jpg", "caption": { "vi": "Chợ Đồng Xuân những ngày giáp Tết, giai đoạn 1920–1929", "en": "Đồng Xuân Market on the eve of Tết, 1920–1929" }, "source": "Bảo tàng Lịch sử Quốc gia (baotanglichsu.vn)", "aiGenerated": false },
+        { "src": "assets/img/cho-dong-xuan/nay-1.jpg", "caption": { "vi": "Chợ Đồng Xuân ngày nay", "en": "Đồng Xuân Market today" }, "source": "Wikipedia", "aiGenerated": false }
+      ],
+      "youtube": "", "pano360": [], "podcast": "",
+      "thenNow": {
+        "then": { "src": "assets/img/cho-dong-xuan/xua-1.jpg", "caption": { "vi": "Chợ Đồng Xuân, 1920–1929", "en": "Đồng Xuân Market, 1920–1929" }, "source": "Bảo tàng Lịch sử Quốc gia (baotanglichsu.vn)" },
+        "now": { "src": "assets/img/cho-dong-xuan/nay-1.jpg", "caption": { "vi": "Chợ Đồng Xuân ngày nay", "en": "Đồng Xuân Market today" }, "source": "Wikipedia" }
+      },
+      "visit": {
+        "hours": { "vi": "Chợ chính trong nhà: 6:00 – 18:00 hằng ngày (tùy sạp; đông nhất 8:00 – 16:00). Phố đi bộ và chợ đêm Đồng Xuân phía trước chợ: 18:00 – 23:00 tối Thứ Sáu, Thứ Bảy, Chủ Nhật. Miễn phí.", "en": "Indoor market: 6:00 – 18:00 daily (varies by stall; busiest 8:00 – 16:00). Walking street and Đồng Xuân night market in front: 18:00 – 23:00 on Friday, Saturday and Sunday evenings. Free." },
+        "note": { "vi": "Có bãi gửi xe quanh khu vực chợ; giá cần kiểm tra thực tế. Nên tham quan vào buổi sáng, có thể kết hợp tìm hiểu lịch sử chiến đấu bảo vệ chợ Đồng Xuân mùa đông năm 1946. Chú ý tư trang và hỏi giá trước khi mua hàng.", "en": "Parking around the market; check prices on site. Mornings are best; combine the visit with the story of the fight to defend the market in winter 1946. Watch your belongings and ask prices before buying." }
+      },
+      "quiz": {
+        "question": { "vi": "Chợ Đồng Xuân bị ném bom vào thời gian nào?", "en": "When was Đồng Xuân Market bombed?" },
+        "options": [
+          { "vi": "19/12/1946", "en": "19 Dec 1946" },
+          { "vi": "25/12/1946", "en": "25 Dec 1946" },
+          { "vi": "11–13/2/1947", "en": "11–13 Feb 1947" }
+        ],
+        "answer": 2
+      },
+      "sources": [ { "title": "[ĐIỀN NỘI DUNG]", "url": "[ĐIỀN LINK]" } ]
+    },
+
+    {
+      "id": "so-86-hang-bac",
+      "layer": "chi-huy",
+      "featured": false,
+      "coords": [21.0340596, 105.8516767],
+      "dateStart": "1946-12",
+      "dateEnd": "1947-02",
+      "timeLabel": { "vi": "12/1946 – 2/1947", "en": "Dec 1946 – Feb 1947" },
+      "name": { "vi": "Số 86 Hàng Bạc", "en": "No. 86 Hàng Bạc Street" },
+      "shortName": { "vi": "86 Hàng Bạc", "en": "86 Hàng Bạc" },
+      "address": { "vi": "86 Hàng Bạc, phường Hoàn Kiếm, Hà Nội", "en": "86 Hàng Bạc Street, Hoàn Kiếm Ward, Hanoi" },
+      "summary": {
+        "vi": "Trụ sở Ban chỉ huy Trung đoàn Thủ đô (12/1946 – 2/1947).",
+        "en": "Command post of the Capital Regiment (Dec 1946 – Feb 1947)."
+      },
+      "story": {
+        "vi": "Từ tháng 12/1946 đến tháng 2/1947, số 86 Hàng Bạc là trụ sở Ban chỉ huy Trung đoàn Thủ đô.\n\nĐây là ngôi nhà 3 tầng kiểu Pháp, xây đầu những năm 1920, trên diện tích hơn 200 m². Trước năm 1945, chủ nhà là ông Chấn Hưng – nhà tư sản yêu nước chuyên buôn bán vàng bạc; cửa hàng của ông được đánh giá là một trong những tiệm vàng bạc lớn nhất Đông Dương thời đó.\n\nTrong 60 ngày đêm bảo vệ Hà Nội, ngôi nhà được chọn làm trụ sở Ban chỉ huy Trung đoàn Thủ đô vì nhà rộng, nằm giữa Liên khu I, có hầm kiên cố vốn là hầm rượu và cổng sau thông ra ngõ Hài Tượng nên dễ thoát hiểm, liên lạc. Ban chỉ huy thường họp ở tầng 2, có đường thông sang nhà bên cạnh để truyền mệnh lệnh. Năm 1982, Sở Văn hóa – Thông tin Hà Nội gắn biển lưu niệm tại đây; ngày nay đây là \"Ngôi nhà di sản 86 Hàng Bạc\", một điểm tham quan lịch sử của phố cổ.",
+        "en": "From December 1946 to February 1947, No. 86 Hàng Bạc was the command post of the Capital Regiment.\n\nIt is a three-storey French-style house built in the early 1920s on more than 200 m². Before 1945 it belonged to Mr Chấn Hưng, a patriotic merchant in gold and silver whose shop was counted among the largest in Indochina.\n\nDuring the 60 days and nights defending Hanoi, the house was chosen as the Capital Regiment's command post: it was large, in the middle of Inter-zone I, had a solid cellar (once a wine cellar) and a back gate onto Hài Tượng Alley for escape and liaison. The command usually met on the second floor, with a passage to the next house to relay orders. In 1982 the Hanoi Department of Culture and Information put up a memorial plaque; today it is the \"86 Hàng Bạc Heritage House\", a historic stop in the Old Quarter."
+      },
+      "images": [
+        { "src": "assets/img/so-86-hang-bac/xua-1.jpg", "caption": { "vi": "Phố Hàng Bạc (Rue des Changeurs) thời Pháp, bưu ảnh", "en": "Hàng Bạc Street (Rue des Changeurs), French-era postcard" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false },
+        { "src": "assets/img/so-86-hang-bac/nay-1.webp", "caption": { "vi": "Ngôi nhà số 86 Hàng Bạc ngày nay", "en": "No. 86 Hàng Bạc today" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false }
+      ],
+      "youtube": "", "pano360": [], "podcast": "",
+      "thenNow": {
+        "then": { "src": "assets/img/so-86-hang-bac/xua-1.jpg", "caption": { "vi": "Phố Hàng Bạc thời Pháp", "en": "Hàng Bạc Street, French era" }, "source": "[ĐIỀN NGUỒN]" },
+        "now": { "src": "assets/img/so-86-hang-bac/nay-1.webp", "caption": { "vi": "Số 86 Hàng Bạc ngày nay", "en": "No. 86 Hàng Bạc today" }, "source": "[ĐIỀN NGUỒN]" }
+      },
+      "visit": {
+        "hours": { "vi": "Chưa có giờ tham quan di tích công cộng được xác nhận. Không có vé tham quan công cộng.", "en": "No confirmed public visiting hours. No public tickets." },
+        "note": { "vi": "Gửi xe tại các điểm trông giữ xe hợp pháp quanh khu phố cổ. Không mặc định có thể vào bên trong.", "en": "Park at licensed lots around the Old Quarter. Entry inside is not guaranteed." }
+      },
+      "quiz": {
+        "question": { "vi": "Số 86 Hàng Bạc từng là trụ sở của đơn vị nào?", "en": "No. 86 Hàng Bạc was the headquarters of which unit?" },
+        "options": [
+          { "vi": "Ban chỉ huy Trung đoàn Thủ đô", "en": "The Capital Regiment command" },
+          { "vi": "Đài Tiếng nói Việt Nam", "en": "The Voice of Vietnam" },
+          { "vi": "Bộ Quốc phòng", "en": "The Ministry of Defence" }
+        ],
+        "answer": 0
+      },
+      "sources": [
+        { "title": "Di tích lịch sử 86 Hàng Bạc – bài viết của Nguyễn Ngọc Sơn, nhóm Facebook \"Hà Nội ngày tháng cũ\"", "url": "[ĐIỀN LINK]" }
+      ]
+    },
+
+    {
+      "id": "tuong-dai-cam-tu",
+      "layer": "tuong-niem",
+      "featured": false,
+      "coords": [21.0312258, 105.8535188],
+      "dateStart": "",
+      "dateEnd": "",
+      "timeLabel": { "vi": "Dựng năm 1984", "en": "Erected in 1984" },
+      "name": { "vi": "Tượng đài Cảm tử", "en": "Suicide Squad Monument" },
+      "shortName": { "vi": "Tượng đài Cảm tử", "en": "Suicide Squad Monument" },
+      "address": { "vi": "Khuôn viên đền Bà Kiệu, 59 Đinh Tiên Hoàng, Hoàn Kiếm, Hà Nội (vị trí cũ)", "en": "Grounds of Bà Kiệu Temple, 59 Đinh Tiên Hoàng, Hoàn Kiếm, Hanoi (former location)" },
+      "summary": {
+        "vi": "Tượng đài \"Cảm tử cho Tổ quốc quyết sinh\" bên Hồ Gươm, dựng năm 1984.",
+        "en": "The \"Suicide Squad for the Fatherland's survival\" monument by Hồ Gươm, erected in 1984."
+      },
+      "story": {
+        "vi": "Để tưởng nhớ những người con của Thủ đô đã ngã xuống trong những ngày đầu của cuộc kháng chiến chống Pháp, năm 1984 Hà Nội cho xây dựng tượng đài \"Cảm tử cho Tổ quốc quyết sinh\" tại khu vực bờ Hồ Gươm, cạnh đền Bà Kiệu.\n\nCông trình do cố nghệ sĩ Kim Giao sáng tác, thể hiện ba nhân vật: ở giữa là người chiến sĩ Vệ quốc đoàn cầm bom ba càng, hai bên là cô gái mặc áo dài cầm gươm và anh công nhân ngồi cầm súng. Ba hình tượng đại diện cho ba lực lượng tham gia Toàn quốc kháng chiến ở Hà Nội cuối năm 1946, đầu năm 1947. Khẩu hiệu \"Quyết tử để Tổ quốc quyết sinh\" trên bệ tượng là lời trích từ bức thư động viên Bác Hồ gửi các chiến sĩ Vệ quốc đoàn ở Hà Nội những ngày đầu Toàn quốc kháng chiến.\n\nTheo kế hoạch chỉnh trang phía đông hồ Hoàn Kiếm từ tháng 8–9/2026, tượng đài được di chuyển về khuôn viên Trung đoàn 692, Sư đoàn Bộ binh 301, Bộ Tư lệnh Thủ đô.",
+        "en": "To honour the sons and daughters of the capital who fell in the first days of the resistance against the French, in 1984 Hanoi erected the monument \"Suicide Squad for the Fatherland's survival\" on the shore of Hồ Gươm, next to Bà Kiệu Temple.\n\nCreated by the late artist Kim Giao, it shows three figures: in the middle a National Guard soldier holding a three-pronged pole charge, flanked by a young woman in áo dài holding a sword and a kneeling worker with a rifle. They stand for the three forces that fought in Hanoi at the end of 1946 and the start of 1947. The slogan on the base, \"Determined to die so the Fatherland may live\", quotes Uncle Hồ's letter of encouragement to the National Guard soldiers in Hanoi in the first days of the resistance.\n\nUnder the plan to redevelop the east side of Hoàn Kiếm Lake from August–September 2026, the monument is being moved to the grounds of Regiment 692, 301st Infantry Division, Capital Command."
+      },
+      "images": [
+        { "src": "assets/img/tuong-dai-cam-tu/nay-1.jpg", "caption": { "vi": "Tượng đài \"Cảm tử cho Tổ quốc quyết sinh\" bên Hồ Gươm", "en": "The monument by Hồ Gươm" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false }
+      ],
+      "youtube": "", "pano360": [], "podcast": "", "thenNow": {},
+      "visit": {
+        "hours": { "vi": "Không gian công cộng ngoài trời; cần kiểm tra vị trí hiện tại của tượng trước khi đến. Miễn phí.", "en": "An outdoor public space; check where the statue currently stands before visiting. Free." },
+        "note": { "vi": "Gửi xe tại các điểm trông giữ xe quanh hồ Hoàn Kiếm. Có thông tin về phương án di chuyển tượng trong năm 2026, cần xác minh vị trí thực tế trước khi đến.", "en": "Park around Hoàn Kiếm Lake. The statue is reportedly being relocated in 2026, so confirm its location first." }
+      },
+      "quiz": {
+        "question": { "vi": "Tượng đài Cảm tử nằm ở đâu?", "en": "Where is the Suicide Squad Monument?" },
+        "options": [
+          { "vi": "Làng Vạn Phúc", "en": "Vạn Phúc Village" },
+          { "vi": "Bên Hồ Gươm", "en": "Beside Hồ Gươm" },
+          { "vi": "Trong hang Trầm", "en": "Inside Trầm Cave" }
+        ],
+        "answer": 1
+      },
+      "sources": [
+        { "title": "Báo Dân Trí (dantri.com.vn) – bài về tượng đài Cảm tử và tượng đài Quyết tử", "url": "[ĐIỀN LINK]" }
+      ]
+    },
+
+    {
+      "id": "tuong-quyet-tu-hang-dau",
+      "layer": "tuong-niem",
+      "featured": false,
+      "coords": [21.040056, 105.8464835],
+      "dateStart": "",
+      "dateEnd": "",
+      "timeLabel": { "vi": "Khánh thành 22/12/2004", "en": "Unveiled 22 Dec 2004" },
+      "name": { "vi": "Tượng \"Quyết tử để Tổ quốc quyết sinh\"", "en": "\"Determined to die so the Fatherland may live\" statue" },
+      "shortName": { "vi": "Tượng Quyết tử", "en": "Quyết tử statue" },
+      "address": { "vi": "Vườn hoa Vạn Xuân (vườn hoa Hàng Đậu cũ), Hà Nội", "en": "Vạn Xuân flower garden (former Hàng Đậu garden), Hanoi" },
+      "summary": {
+        "vi": "Tượng tưởng niệm tại vườn hoa Hàng Đậu.",
+        "en": "A memorial statue in the Hàng Đậu flower garden."
+      },
+      "story": {
+        "vi": "Tượng \"Quyết tử để Tổ quốc quyết sinh\" đặt tại vườn hoa Hàng Đậu.\n\nTượng đài tại vườn hoa Vạn Xuân (vườn hoa Hàng Đậu) khánh thành ngày 22/12/2004 sau 90 ngày thi công. Tượng được ghép từ 34 khối đá, tổng chiều cao 9,7 m, nặng hơn 300 tấn, làm theo mẫu phác thảo của nhà điêu khắc Vũ Đại Bình và họa sĩ Mai Văn Kế.\n\nMặt trước tượng đài là hình tượng người chiến sĩ quyết tử ôm bom ba càng trong tư thế sẵn sàng lao vào xe tăng địch và thiếu nữ Hà Nội đang kêu gọi đồng bào chiến đấu bảo vệ Thủ đô, phía trên là dòng chữ \"Quyết tử để Tổ quốc quyết sinh\". Mặt sau là hình tượng người chiến sĩ tự vệ chắc tay súng sẵn sàng chiến đấu. Hình ảnh người chiến sĩ ôm bom ba càng đã trở thành biểu tượng cho 60 ngày đêm bảo vệ Thủ đô.",
+        "en": "The statue \"Determined to die so the Fatherland may live\" stands in the Hàng Đậu flower garden.\n\nThe monument in Vạn Xuân garden (formerly Hàng Đậu garden) was unveiled on 22 December 2004 after 90 days of work. It is made of 34 stone blocks, 9.7 m tall and over 300 tonnes, from sketches by sculptor Vũ Đại Bình and painter Mai Văn Kế.\n\nThe front shows a suicide fighter clutching a three-pronged pole charge, ready to throw himself at an enemy tank, and a young Hanoi woman calling the people to defend the capital, beneath the words \"Determined to die so the Fatherland may live\". The back shows a self-defence militiaman gripping his rifle. The fighter with the pole charge has become the symbol of the 60 days and nights defending the capital."
+      },
+      "images": [
+        { "src": "assets/img/tuong-quyet-tu-hang-dau/nay-1.webp", "caption": { "vi": "Mặt trước tượng đài \"Quyết tử để Tổ quốc quyết sinh\"", "en": "Front of the monument" }, "source": "Báo Dân Trí", "aiGenerated": false }
+      ],
+      "youtube": "", "pano360": [], "podcast": "", "thenNow": {},
+      "visit": {
+        "hours": { "vi": "Không gian công cộng ngoài trời. Miễn phí.", "en": "An outdoor public space. Free." },
+        "note": { "vi": "Gửi xe tại các điểm trông giữ xe hợp pháp xung quanh. Cần kiểm tra tình trạng trưng bày thực tế trước khi đến.", "en": "Park at licensed lots nearby. Check the current state of the site before visiting." }
+      },
+      "quiz": {
+        "question": { "vi": "Tượng \"Quyết tử để Tổ quốc quyết sinh\" đặt ở đâu?", "en": "Where does the \"Determined to die so the Fatherland may live\" statue stand?" },
+        "options": [
+          { "vi": "Vườn hoa Hàng Đậu", "en": "Hàng Đậu flower garden" },
+          { "vi": "Pháo đài Láng", "en": "Láng Fort" },
+          { "vi": "Số 18 Nguyễn Du", "en": "18 Nguyễn Du" }
+        ],
+        "answer": 0
+      },
+      "sources": [
+        { "title": "Báo Dân Trí (dantri.com.vn) – bài về tượng đài Quyết tử tại vườn hoa Vạn Xuân", "url": "[ĐIỀN LINK]" }
+      ]
+    }
+  ],
+
+  "tours": [
+    {
+      "id": "tour-hanh-trinh-chinh",
+      "name": { "vi": "Tour 1 ngày – Hành trình chính", "en": "One-day tour – The main journey" },
+      "duration": { "vi": "1 ngày", "en": "1 day" },
+      "description": {
+        "vi": "Đi theo dấu Lời kêu gọi: từ căn gác ở Vạn Phúc, đến hang Trầm, rồi về Pháo đài Láng. [ĐIỀN NỘI DUNG: gợi ý phương tiện, giờ xuất phát]",
+        "en": "Follow the Appeal: from the room in Vạn Phúc, to Trầm Cave, then to Láng Fort. [ĐIỀN NỘI DUNG]"
+      },
+      "stops": ["van-phuc", "hang-tram", "phao-dai-lang"]
+    },
+    {
+      "id": "tour-di-bo-lien-khu-1",
+      "name": { "vi": "Tour đi bộ nửa ngày – Liên khu 1 phố cổ", "en": "Half-day walking tour – Inter-zone 1, Old Quarter" },
+      "duration": { "vi": "Nửa ngày, đi bộ", "en": "Half a day, on foot" },
+      "description": {
+        "vi": "Đi bộ qua các địa chỉ đỏ trong phố cổ và quanh Hồ Gươm. Thứ tự điểm dừng là gợi ý, nhóm kiểm tra lại cho hợp lộ trình. [ĐIỀN NỘI DUNG]",
+        "en": "Walk past the red addresses in the Old Quarter and around Hồ Gươm. [ĐIỀN NỘI DUNG]"
+      },
+      "stops": ["cho-dong-xuan", "hang-dau-tap-kich", "tuong-quyet-tu-hang-dau", "so-86-hang-bac", "tuong-dai-cam-tu", "bac-bo-phu", "pho-hang-bai", "truong-trung-vuong"]
+    }
+  ],
+
+  "project": {
+    "team": {
+      "name": { "vi": "[ĐIỀN NỘI DUNG: tên nhóm]", "en": "[ĐIỀN NỘI DUNG]" },
+      "school": { "vi": "[ĐIỀN NỘI DUNG: trường, lớp]", "en": "[ĐIỀN NỘI DUNG]" },
+      "intro": {
+        "vi": "Bản đồ số đi kèm video dự thi \"Hành trình Ký ức Toàn quốc kháng chiến\", kỷ niệm 80 năm Ngày Toàn quốc kháng chiến 19/12/1946. [ĐIỀN NỘI DUNG]",
+        "en": "A digital map accompanying our entry for the \"Memory Journey of the National Resistance\" video contest, marking the 80th anniversary of 19 December 1946. [ĐIỀN NỘI DUNG]"
+      },
+      "members": [
+        { "name": "[ĐIỀN NỘI DUNG]", "role": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" } },
+        { "name": "[ĐIỀN NỘI DUNG]", "role": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" } },
+        { "name": "[ĐIỀN NỘI DUNG]", "role": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" } }
+      ]
+    },
+    "witnesses": [
+      { "name": "[ĐIỀN NỘI DUNG: nhân chứng 1]", "bio": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" }, "photo": "", "photoSource": "", "video": "[ĐIỀN LINK]" },
+      { "name": "[ĐIỀN NỘI DUNG: nhân chứng 2]", "bio": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" }, "photo": "", "photoSource": "", "video": "[ĐIỀN LINK]" },
+      { "name": "[ĐIỀN NỘI DUNG: nhân chứng 3]", "bio": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" }, "photo": "", "photoSource": "", "video": "[ĐIỀN LINK]" }
+    ],
+    "contestVideo": { "title": { "vi": "Video dự thi", "en": "Contest video" }, "url": "[ĐIỀN LINK]" },
+    "podcasts": [
+      { "title": { "vi": "Tập 1 – [ĐIỀN NỘI DUNG]", "en": "Episode 1 – [ĐIỀN NỘI DUNG]" }, "description": { "vi": "", "en": "" }, "url": "[ĐIỀN LINK]" },
+      { "title": { "vi": "Tập 2 – [ĐIỀN NỘI DUNG]", "en": "Episode 2 – [ĐIỀN NỘI DUNG]" }, "description": { "vi": "", "en": "" }, "url": "[ĐIỀN LINK]" },
+      { "title": { "vi": "Tập 3 – [ĐIỀN NỘI DUNG]", "en": "Episode 3 – [ĐIỀN NỘI DUNG]" }, "description": { "vi": "", "en": "" }, "url": "[ĐIỀN LINK]" }
+    ],
+    "feedbackForm": "[ĐIỀN LINK GOOGLE FORM]",
+    "padlet": { "url": "[ĐIỀN LINK PADLET]", "qr": "assets/img/tri-an/padlet-qr.png" },
+    "sources": [
+      { "title": "[ĐIỀN NỘI DUNG: nguồn chung cho cả dự án]", "url": "[ĐIỀN LINK]" }
+    ]
+  }
+}
