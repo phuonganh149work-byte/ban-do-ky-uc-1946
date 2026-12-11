@@ -36,7 +36,7 @@
       "layer": "loi-keu-goi",
       "featured": true,
       "journeyOrder": 1,
-      "coords": "[ĐIỀN TỌA ĐỘ]",
+      "coords": [20.9774372, 105.7761874],
       "dateStart": "1946-12-03",
       "dateEnd": "1946-12-19",
       "timeLabel": { "vi": "3 – 19/12/1946", "en": "3 – 19 Dec 1946" },
@@ -120,7 +120,7 @@
       "podcast": "[ĐIỀN LINK]",
       "thenNow": {},
       "visit": {
-        "hours": { "vi": "[ĐIỀN NỘI DUNG]", "en": "[ĐIỀN NỘI DUNG]" },
+        "hours": { "vi": "Chùa Trầm mở cửa tự do suốt ngày, không thu vé vào cửa.", "en": "Trầm Pagoda is open freely all day, with no admission fee." },
         "note":  { "vi": "Có thể tìm điểm trông giữ xe ở chân núi Trầm hoặc khu vực chùa; nên hỏi nơi gửi xe và mức phí khi đến. Ghim trên bản đồ đặt tại chùa Trầm, hang nằm trong cùng quần thể núi Trầm.", "en": "Look for parking at the foot of Trầm Mountain or near the pagoda; check the spot and fee on arrival. The map pin marks Trầm Pagoda; the cave is in the same Trầm Mountain complex." }
       },
       "quiz": {
@@ -142,7 +142,7 @@
       "layer": "hieu-lenh",
       "featured": true,
       "journeyOrder": 3,
-      "coords": "[ĐIỀN TỌA ĐỘ]",
+      "coords": [21.0206875, 105.8063594],
       "dateStart": "1946-12-19T20:03",
       "dateEnd": "1946-12-19T20:03",
       "timeLabel": { "vi": "20:03 ngày 19/12/1946", "en": "8:03 pm, 19 Dec 1946" },
@@ -381,8 +381,8 @@
         "en": "Where platoon leader Nguyễn Văn Thiềng (Trần Thành) fell on 23 December 1946."
       },
       "story": {
-        "vi": "Ngày 23/12/1946, Trung đội trưởng Nguyễn Văn Thiềng (Trần Thành) hy sinh tại số 18 Nguyễn Du.\n\n[ĐIỀN NỘI DUNG]",
-        "en": "On 23 December 1946, platoon leader Nguyễn Văn Thiềng (Trần Thành) fell at No. 18 Nguyễn Du.\n\n[ĐIỀN NỘI DUNG]"
+        "vi": "Ngày 23/12/1946, Trung đội trưởng Nguyễn Văn Thiềng (Trần Thành) hy sinh tại số 18 Nguyễn Du.\n\nSố 18 Nguyễn Du (Hà Nội) là một địa chỉ đỏ giàu dấu ấn lịch sử, nơi từng đặt trụ sở Bộ Tổng tham mưu trong những ngày đầu Toàn quốc kháng chiến cuối năm 1946. Tại chính khu vực chiến lũy này, vào ngày 23/12/1946, người chiến sĩ cảm tử trẻ tuổi Nguyễn Văn Thiềng (bí danh Trần Thành) đã ôm bom ba càng anh dũng lao lên chặn đánh xe tăng Pháp tiến công. Khi quả bom không phát nổ và hỏa lực địch bắn xối xả, anh đã ngã xuống ở tuổi 19, để lại hình ảnh bất tử cho tinh thần \"Quyết tử cho Tổ quốc quyết sinh\" của quân dân Thủ đô.\n\nSự hy sinh kiên cường của Anh hùng Lực lượng vũ trang nhân dân Nguyễn Văn Thiềng đã biến số 18 Nguyễn Du thành biểu tượng thiêng liêng về lòng yêu nước và khí phách Hà Nội bất khuất.",
+        "en": "On 23 December 1946, platoon leader Nguyễn Văn Thiềng (Trần Thành) fell at No. 18 Nguyễn Du.\n\nNo. 18 Nguyễn Du (Hanoi) is a \"red address\" rich in history: it housed the headquarters of the General Staff in the first days of the National Resistance at the end of 1946. On this very barricade, on 23 December 1946, the young suicide fighter Nguyễn Văn Thiềng (alias Trần Thành) clutched a three-pronged pole charge and charged an advancing French tank. When the charge failed to explode under a hail of enemy fire, he fell at the age of 19, leaving an undying image of the capital's spirit: \"Determined to die so the Fatherland may live\".\n\nThe steadfast sacrifice of Hero of the People's Armed Forces Nguyễn Văn Thiềng turned No. 18 Nguyễn Du into a sacred symbol of patriotism and of Hanoi's unyielding spirit."
       },
       "images": [
         { "src": "assets/img/so-18-nguyen-du/xua-nay-1.webp", "caption": { "vi": "Số 18 Nguyễn Du xưa (trên) và nay (dưới)", "en": "18 Nguyễn Du then (top) and now (bottom)" }, "source": "[ĐIỀN NGUỒN]", "aiGenerated": false }
@@ -464,8 +464,8 @@
         "en": "Site of raids between 19 and 29 December 1946."
       },
       "story": {
-        "vi": "Trong các ngày 19–29/12/1946, tại khu vực Hàng Đậu đã diễn ra trận tập kích.\n\nPhố Hàng Đậu dài 272 m, bắt đầu từ đê Yên Phụ đến ngã sáu Hàng Than – Hàng Đậu – Hàng Giấy – Hàng Cót – Phan Đình Phùng – Quán Thánh. Thế kỷ 19, thời Nguyễn, phố được coi là ranh giới hai khu Cửa Bắc và Cửa Đông. Đầu phố giáp chân đê xưa kia có cửa ô Phúc Lâm, người dân vẫn gọi là cửa ô Hàng Đậu; cửa ô này đã bị dỡ khi xây dốc gạch lên cầu Long Biên.\n\n[ĐIỀN NỘI DUNG: diễn biến trận tập kích]",
-        "en": "Between 19 and 29 December 1946, raids took place in the Hàng Đậu area.\n\nHàng Đậu Street is 272 m long, running from the Yên Phụ dyke to the six-way junction of Hàng Than, Hàng Đậu, Hàng Giấy, Hàng Cót, Phan Đình Phùng and Quán Thánh. In the 19th century, under the Nguyễn, it marked the boundary between the Cửa Bắc and Cửa Đông quarters. Where it met the dyke stood the Phúc Lâm gate, known locally as the Hàng Đậu gate; it was pulled down when the brick ramp to Long Biên Bridge was built.\n\n[ĐIỀN NỘI DUNG]"
+        "vi": "Trong các ngày 19–29/12/1946, tại khu vực Hàng Đậu đã diễn ra trận tập kích.\n\nPhố Hàng Đậu dài 272 m, bắt đầu từ đê Yên Phụ đến ngã sáu Hàng Than – Hàng Đậu – Hàng Giấy – Hàng Cót – Phan Đình Phùng – Quán Thánh. Thế kỷ 19, thời Nguyễn, phố được coi là ranh giới hai khu Cửa Bắc và Cửa Đông. Đầu phố giáp chân đê xưa kia có cửa ô Phúc Lâm, người dân vẫn gọi là cửa ô Hàng Đậu; cửa ô này đã bị dỡ khi xây dốc gạch lên cầu Long Biên.\n\nĐêm 19 rạng sáng ngày 20/12/1946, khu vực phố Hàng Đậu – đầu cầu Long Biên trở thành một trong những chiến tuyến mở màn ác liệt nhất của quân và dân Thủ đô trong ngày đầu Toàn quốc kháng chiến. Ngay khi tiếng súng lệnh vang lên, các chiến sĩ Đại đội 2 (Tiểu đoàn 101) cùng tự vệ địa phương đã dựng chiến lũy khóa chặt cửa ngõ phía Bắc vào Liên khu I, chủ động tập kích tiêu diệt các chốt gác của địch quanh đầu cầu Long Biên.\n\nRạng sáng 20/12, trước đợt phản kích dữ dội có xe tăng và thiết giáp yểm trợ của thực dân Pháp, quân ta đã bám trụ kiên cường với tấm gương chiến đấu và hy sinh anh dũng của Chính trị viên Lê Gia Đỉnh. Chiến thắng tại chốt Hàng Đậu đã bẻ gãy mũi tiến công đầu tiên của địch vào khu phố cổ, góp phần quan trọng giữ vững thế trận để Trung đoàn Thủ đô cầm chân quân Pháp suốt 60 ngày đêm lịch sử.",
+        "en": "Between 19 and 29 December 1946, raids took place in the Hàng Đậu area.\n\nHàng Đậu Street is 272 m long, running from the Yên Phụ dyke to the six-way junction of Hàng Than, Hàng Đậu, Hàng Giấy, Hàng Cót, Phan Đình Phùng and Quán Thánh. In the 19th century, under the Nguyễn, it marked the boundary between the Cửa Bắc and Cửa Đông quarters. Where it met the dyke stood the Phúc Lâm gate, known locally as the Hàng Đậu gate; it was pulled down when the brick ramp to Long Biên Bridge was built.\n\nOn the night of 19 December 1946, into the early hours of the 20th, the Hàng Đậu – Long Biên bridgehead area became one of the fiercest opening fronts for the soldiers and people of the capital on the first day of the National Resistance. As soon as the signal shot rang out, soldiers of the 2nd Company (101st Battalion) and local self-defence units threw up barricades to seal the northern gateway into Inter-zone I, and launched raids that wiped out enemy guard posts around the Long Biên bridgehead.\n\nAt dawn on 20 December, facing a fierce French counter-attack backed by tanks and armoured vehicles, our forces held their ground, led by the courage and sacrifice of political commissar Lê Gia Đỉnh. The victory at the Hàng Đậu post broke the enemy's first thrust into the Old Quarter and helped hold the line so that the Capital Regiment could pin down the French for 60 historic days and nights."
       },
       "images": [
         { "src": "assets/img/hang-dau-tap-kich/xua-1.jpg", "caption": { "vi": "Tháp nước Hàng Đậu (ảnh tư liệu)", "en": "Hàng Đậu water tower (archive photo)" }, "source": "Cafef.vn", "aiGenerated": false },
@@ -781,11 +781,11 @@
 
   "project": {
     "team": {
-      "name": { "vi": "[ĐIỀN NỘI DUNG: tên nhóm]", "en": "[ĐIỀN NỘI DUNG]" },
+      "name": { "vi": "Đội FDE cười hehehe", "en": "Team FDE cười hehehe" },
       "school": { "vi": "[ĐIỀN NỘI DUNG: trường, lớp]", "en": "[ĐIỀN NỘI DUNG]" },
       "intro": {
-        "vi": "Bản đồ số đi kèm video dự thi \"Hành trình Ký ức Toàn quốc kháng chiến\", kỷ niệm 80 năm Ngày Toàn quốc kháng chiến 19/12/1946. [ĐIỀN NỘI DUNG]",
-        "en": "A digital map accompanying our entry for the \"Memory Journey of the National Resistance\" video contest, marking the 80th anniversary of 19 December 1946. [ĐIỀN NỘI DUNG]"
+        "vi": "Bản đồ số đi kèm video dự thi, kỷ niệm 80 năm Ngày Toàn quốc kháng chiến 19/12/1946. Nhóm xây dựng \"Bản đồ số – Hành trình ký ức\" như một nhịp cầu nối quá khứ với hiện tại, đưa những địa danh lịch sử cùng câu chuyện phía sau mỗi dấu tích đến gần hơn với người trẻ bằng công nghệ số.",
+        "en": "A digital map accompanying our contest video, marking the 80th anniversary of the National Resistance Day, 19 December 1946. We built the \"Digital Map – Memory Journey\" as a bridge between past and present, bringing historic places and the stories behind each trace closer to young people through digital technology."
       },
       "members": [
         { "name": "[ĐIỀN NỘI DUNG]", "role": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" } },
@@ -794,18 +794,25 @@
       ]
     },
     "witnesses": [
-      { "name": "[ĐIỀN NỘI DUNG: nhân chứng 1]", "bio": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" }, "photo": "", "photoSource": "", "video": "[ĐIỀN LINK]" },
-      { "name": "[ĐIỀN NỘI DUNG: nhân chứng 2]", "bio": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" }, "photo": "", "photoSource": "", "video": "[ĐIỀN LINK]" },
-      { "name": "[ĐIỀN NỘI DUNG: nhân chứng 3]", "bio": { "vi": "[ĐIỀN NỘI DUNG]", "en": "" }, "photo": "", "photoSource": "", "video": "[ĐIỀN LINK]" }
+      { "name": "Ông Nguyễn Hữu Đang", "bio": { "vi": "86 tuổi, cựu chiến binh, hiện trú tại Ninh Hiệp. Thời công tác trong Quân đội nhân dân Việt Nam, ông phụ trách mảng tuyên truyền; khi nghỉ hưu, ông thường làm diễn giả trong nhiều chuyên đề lịch sử. Gia đình ông có truyền thống cách mạng, cha ông là lão thành cách mạng.", "en": "86, a veteran living in Ninh Hiệp. In the Vietnam People's Army he worked in propaganda; since retiring he has often spoken on historical topics. His family has a revolutionary tradition: his father was a veteran revolutionary." }, "photo": "", "photoSource": "", "video": "" },
+      { "name": "Ông Phạm Ngọc Thuần", "bio": { "vi": "92 tuổi, cựu Giám đốc Nhà máy Cơ khí Z133 (Bộ Quốc phòng), hiện trú tại Gia Lâm. Ông tham gia sản xuất binh khí từ năm 15 tuổi, là Chiến sĩ thi đua cơ sở và vinh dự 10 lần được gặp Bác Hồ.", "en": "92, former director of the Z133 Engineering Factory (Ministry of Defence), living in Gia Lâm. He began making weapons at 15, was named an Emulation Fighter, and had the honour of meeting Uncle Hồ ten times." }, "photo": "", "photoSource": "", "video": "" },
+      { "name": "Ông Đặng Đình Điền", "bio": { "vi": "75 tuổi, cựu chiến binh Thành cổ Quảng Trị, hiện trú tại Chương Mỹ và đang tham gia công tác quản lý di sản Hang Trầm thuộc chùa Trầm.", "en": "75, a veteran of the Quảng Trị Citadel, living in Chương Mỹ, where he now helps look after the Trầm Cave heritage site at Trầm Pagoda." }, "photo": "", "photoSource": "", "video": "" }
     ],
-    "contestVideo": { "title": { "vi": "Video dự thi", "en": "Contest video" }, "url": "[ĐIỀN LINK]" },
+    "contestVideo": {
+      "title": { "vi": "Bài dự thi của đội FDE cười hehehe", "en": "Contest entry by team FDE cười hehehe" },
+      "url": "https://drive.google.com/file/d/1vlCdzdTXxHFC_AyK2LLKtTyvUz25ll-o/view?usp=sharing",
+      "description": {
+        "vi": "Có những ngọn lửa được thắp lên giữa khói lửa chiến tranh, nhưng chưa bao giờ lụi tắt trong dòng chảy thời gian. Có những trang sử đã khép lại, nhưng âm vang của lòng yêu nước, ý chí độc lập và khát vọng tự do vẫn còn ngân vọng trong trái tim mỗi người con đất Việt. Ngày Toàn quốc kháng chiến 19/12/1946 là một dấu son như thế - thời khắc cả dân tộc cùng đứng lên, viết nên bản hùng ca bất khuất bằng lòng quả cảm và tinh thần quyết tử cho Tổ quốc quyết sinh.\n\nLấy cảm hứng từ dòng chảy lịch sử ấy, video được kể qua ba hồi: Hồi I - Ngày Toàn quốc kháng chiến, tái hiện khí thế hào hùng của những ngày đầu toàn quốc đứng lên bảo vệ nền độc lập; Hồi II - Bác Hồ và con người Bác đưa người xem đến gần hơn với vị lãnh tụ kính yêu, người đã khơi nguồn, dẫn dắt và trao truyền ngọn lửa yêu nước bằng tư tưởng lớn lao cùng nhân cách cao đẹp; Hồi III - Người trẻ và trách nhiệm gìn giữ, phát huy ngọn lửa ấy, mở ra sự kết nối giữa quá khứ và hiện tại, gửi gắm lời nhắn nhủ về trách nhiệm của thế hệ trẻ trong hành trình dựng xây và bảo vệ Tổ quốc.\n\nĐặc biệt, nhóm xây dựng \"Bản đồ số - Hành trình ký ức\" như một nhịp cầu nối quá khứ với hiện tại, đưa những địa danh lịch sử cùng câu chuyện phía sau mỗi dấu tích đến gần hơn với người trẻ bằng công nghệ số.\n\nTám mươi năm đã đi qua, thế hệ hôm nay có thể không còn nghe tiếng súng nơi chiến trường, nhưng vẫn mang trong mình trách nhiệm tiếp nối tinh thần của cha ông. Bởi lòng yêu nước không chỉ được viết nên trong những năm tháng chiến tranh, mà còn được chứng minh bằng tri thức, bản lĩnh, khát vọng cống hiến và những hành động thiết thực trong thời bình. Lịch sử trao cho chúng ta niềm tự hào, còn tương lai đặt lên vai chúng ta sứ mệnh viết tiếp những trang sử vẻ vang của dân tộc.",
+        "en": "Some flames are lit amid the fire and smoke of war, yet never die out in the flow of time. Some chapters of history have closed, yet the echo of patriotism, the will for independence and the longing for freedom still rings in the heart of every Vietnamese. The National Resistance Day, 19 December 1946, is one such milestone – the moment the whole nation rose up and wrote an unyielding epic with courage and the spirit of \"determined to die so the Fatherland may live\".\n\nInspired by that flow of history, the video unfolds in three acts: Act I – The National Resistance Day recreates the heroic spirit of the first days when the whole country rose to defend its independence; Act II – Uncle Hồ and the man he was brings viewers closer to the beloved leader who kindled, guided and passed on the flame of patriotism through great ideas and a noble character; Act III – Young people and the duty to keep that flame alive links past and present, with a message about the younger generation's responsibility to build and defend the country.\n\nIn particular, the team built the \"Digital Map – Memory Journey\" as a bridge between past and present, bringing historic places and the stories behind each trace closer to young people through digital technology.\n\nEighty years have passed. Today's generation may no longer hear gunfire on the battlefield, but still carries the duty to continue the spirit of their forebears. For patriotism is not only written in years of war; it is also proven through knowledge, resolve, the wish to contribute and practical actions in peacetime. History gives us pride; the future places on our shoulders the mission of writing the next glorious pages of our nation's story."
+      }
+    },
     "podcasts": [
-      { "title": { "vi": "Tập 1 – [ĐIỀN NỘI DUNG]", "en": "Episode 1 – [ĐIỀN NỘI DUNG]" }, "description": { "vi": "", "en": "" }, "url": "[ĐIỀN LINK]" },
-      { "title": { "vi": "Tập 2 – [ĐIỀN NỘI DUNG]", "en": "Episode 2 – [ĐIỀN NỘI DUNG]" }, "description": { "vi": "", "en": "" }, "url": "[ĐIỀN LINK]" },
-      { "title": { "vi": "Tập 3 – [ĐIỀN NỘI DUNG]", "en": "Episode 3 – [ĐIỀN NỘI DUNG]" }, "description": { "vi": "", "en": "" }, "url": "[ĐIỀN LINK]" }
+      { "title": { "vi": "Tập 1 – [ĐIỀN NỘI DUNG]", "en": "Episode 1 – [ĐIỀN NỘI DUNG]" }, "description": { "vi": "", "en": "" }, "speaker": { "name": "[ĐIỀN NỘI DUNG: tên diễn giả]", "bio": { "vi": "[ĐIỀN NỘI DUNG: giới thiệu diễn giả]", "en": "" }, "photo": "", "photoSource": "" }, "url": "[ĐIỀN LINK]" },
+      { "title": { "vi": "Tập 2 – [ĐIỀN NỘI DUNG]", "en": "Episode 2 – [ĐIỀN NỘI DUNG]" }, "description": { "vi": "", "en": "" }, "speaker": { "name": "[ĐIỀN NỘI DUNG: tên diễn giả]", "bio": { "vi": "[ĐIỀN NỘI DUNG: giới thiệu diễn giả]", "en": "" }, "photo": "", "photoSource": "" }, "url": "[ĐIỀN LINK]" },
+      { "title": { "vi": "Tập 3 – [ĐIỀN NỘI DUNG]", "en": "Episode 3 – [ĐIỀN NỘI DUNG]" }, "description": { "vi": "", "en": "" }, "speaker": { "name": "[ĐIỀN NỘI DUNG: tên diễn giả]", "bio": { "vi": "[ĐIỀN NỘI DUNG: giới thiệu diễn giả]", "en": "" }, "photo": "", "photoSource": "" }, "url": "[ĐIỀN LINK]" }
     ],
     "feedbackForm": "[ĐIỀN LINK GOOGLE FORM]",
-    "padlet": { "url": "[ĐIỀN LINK PADLET]", "qr": "assets/img/tri-an/padlet-qr.png" },
+    "padlet": { "url": "https://padlet.com/26050582/goc-tri-an-nhung-loi-chua-kip-noi-s0267zdveatwcjzrubce", "qr": "assets/img/tri-an/padlet-qr.png" },
     "sources": [
       { "title": "[ĐIỀN NỘI DUNG: nguồn chung cho cả dự án]", "url": "[ĐIỀN LINK]" }
     ]
