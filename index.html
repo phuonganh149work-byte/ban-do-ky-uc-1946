@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bản đồ số – Hành trình Ký ức Toàn quốc kháng chiến 1946</title>
+  <meta name="description" content="Bản đồ số các địa chỉ đỏ ở Hà Nội trong 60 ngày đêm Toàn quốc kháng chiến (19/12/1946 – 17/2/1947).">
+  <meta name="theme-color" content="#e8d9b5">
+  <meta property="og:title" content="Bản đồ số – Hành trình Ký ức Toàn quốc kháng chiến 1946">
+  <meta property="og:description" content="Kỷ niệm 80 năm Ngày Toàn quốc kháng chiến 19/12/1946.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Google Fonts: cả 3 font đều có bộ chữ tiếng Việt (subset vietnamese) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap">
+
+  <!-- Thư viện bản đồ (bản cố định phiên bản, tải từ CDN jsDelivr) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/map.css">
+  <link rel="stylesheet" href="css/panel.css">
+  <link rel="stylesheet" href="css/intro.css">
+  <link rel="stylesheet" href="css/timeline.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <!-- ========== MÀN MỞ ĐẦU ========== -->
+  <section id="intro" class="intro paper" aria-label="Màn mở đầu" hidden></section>
+
+  <!-- ========== THANH TRÊN ========== -->
+  <header class="topbar paper">
+    <a class="brand" href="#/" aria-label="Về bản đồ">
+      <svg class="brand__star" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#a8261b"/><path fill="#e0b23a" d="M12 4.2l2.2 4.9 5.3.5-4 3.6 1.2 5.2L12 15.7l-4.7 2.7 1.2-5.2-4-3.6 5.3-.5z"/></svg>
+      <span class="brand__text">
+        <span class="brand__title" data-i18n="brandTitle">Bản đồ số 1946</span>
+        <span class="brand__sub" data-i18n="brandSub">Hành trình Ký ức</span>
+      </span>
+    </a>
+    <div class="topbar__actions">
+      <button class="btn-icon" id="btn-lang" type="button" aria-label="Đổi ngôn ngữ"><span class="lang-vi">VI</span><span class="lang-sep">|</span><span class="lang-en">EN</span></button>
+      <button class="btn-icon" id="btn-sound" type="button" aria-pressed="false" data-i18n-aria="sound"></button>
+      <button class="btn-icon" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" data-i18n-aria="menu"></button>
+    </div>
+    <div class="dongson-band" aria-hidden="true"></div>
+  </header>
+
+  <!-- Menu trang -->
+  <nav id="menu" class="menu paper paper-edge" hidden>
+    <a href="#/" data-i18n="navMap">Bản đồ</a>
+    <a href="#/tour" data-i18n="navTour">Gợi ý tour</a>
+    <a href="#/ho-chieu" data-i18n="navPassport">Sổ hộ chiếu ký ức</a>
+    <a href="#/tri-an" data-i18n="navThanks">Góc tri ân</a>
+    <a href="#/ve-du-an" data-i18n="navAbout">Về dự án</a>
+    <a href="#/nguon" data-i18n="navSources">Nguồn tư liệu</a>
+    <button type="button" id="btn-replay-intro" data-i18n="navIntro">Xem lại màn mở đầu</button>
+  </nav>
+
+  <!-- ========== BẢN ĐỒ ========== -->
+  <main id="map" class="map" aria-label="Bản đồ"></main>
+  <div class="map-vignette" aria-hidden="true"></div>
+
+  <!-- Nút mở mục lục & chú giải -->
+  <button class="fab fab--catalog" id="btn-catalog" type="button" aria-controls="catalog" aria-expanded="false">
+    <span class="fab__icon" aria-hidden="true"></span><span data-i18n="catalog">Mục lục hồ sơ</span>
+  </button>
+
+  <!-- Mục lục hồ sơ + chú giải lớp -->
+  <aside id="catalog" class="catalog paper" aria-label="Mục lục hồ sơ">
+    <div class="catalog__head">
+      <h2 class="catalog__title" data-i18n="catalogTitle">Mục lục hồ sơ</h2>
+      <button class="btn-close" type="button" id="btn-catalog-close" data-i18n-aria="close">×</button>
+    </div>
+    <h3 class="catalog__label" data-i18n="legend">Chú giải lớp</h3>
+    <ul class="legend" id="legend"></ul>
+    <label class="search">
+      <span class="sr-only" data-i18n="search">Tìm địa điểm</span>
+      <input id="search" type="search" autocomplete="off" data-i18n-placeholder="searchPh" placeholder="Tìm địa điểm…">
+    </label>
+    <div id="catalog-list" class="catalog__list"></div>
+  </aside>
+
+  <!-- Thẻ chế độ Hành trình chính / Tour -->
+  <div id="journey-card" class="journey-card paper paper-edge" hidden aria-live="polite"></div>
+  <div id="tour-bar" class="tour-bar paper" hidden></div>
+
+  <!-- ========== THANH DƯỚI: nút chính + dòng thời gian ========== -->
+  <div class="bottom">
+    <div class="actionbar">
+      <button class="btn-stamp btn-stamp--red" id="btn-journey" type="button"><span data-i18n="journey">Hành trình chính</span></button>
+      <a class="btn-stamp" href="#/tour"><span data-i18n="tour">Tour</span></a>
+      <a class="btn-stamp" href="#/ho-chieu"><span data-i18n="passport">Hộ chiếu</span> <span class="badge" id="passport-count">0</span></a>
+    </div>
+    <section id="timeline" class="timeline paper" aria-label="Dòng thời gian 60 ngày đêm"></section>
+  </div>
+
+  <!-- ========== BẢNG HỒ SƠ ĐỊA ĐIỂM ========== -->
+  <article id="panel" class="panel paper" aria-hidden="true" aria-labelledby="panel-title"></article>
+
+  <!-- ========== TRANG PHỦ (Về dự án, Nguồn, Tri ân, Hộ chiếu, Tour) ========== -->
+  <section id="page" class="page" hidden>
+    <div class="page__sheet paper">
+      <div class="page__head">
+        <h1 class="page__title" id="page-title"></h1>
+        <a class="btn-close" href="#/" data-i18n-aria="close">×</a>
+      </div>
+      <div class="dongson-band" aria-hidden="true"></div>
+      <div class="page__body" id="page-body"></div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Thông báo khi mở bằng file:// hoặc lỗi dữ liệu -->
+  <div id="fatal" class="fatal paper" hidden></div>
+
+  <!-- Thư viện -->
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <!-- Pannellum (VR 360) chỉ được tải khi người xem mở tab VR 360, xem js/panel.js -->
+
+  <!-- Mã nguồn của dự án (thứ tự quan trọng) -->
+  <script src="js/util.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/ink-route.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/compare.js"></script>
+  <script src="js/panel.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/intro.js"></script>
+  <script src="js/journey.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/passport.js"></script>
+  <script src="js/certificate.js"></script>
+  <script src="js/tours.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
