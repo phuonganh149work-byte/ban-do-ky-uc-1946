@@ -29,7 +29,9 @@
     on = !on;
     if (on) {
       player.play().catch(() => { on = false; paint(); U.toast(t('soundMissing')); });
-      U.toast(t('soundOn'));
+      // ghi nguồn nhạc nền (giấy phép CC BY 4.0 yêu cầu ghi tên tác giả)
+      const credit = App.data.meta.backgroundAudioCredit;
+      U.toast(t('soundOn') + (U.isReal(credit) ? ' ♪ ' + credit : ''));
     } else {
       player.pause();
       U.toast(t('soundOff'));
