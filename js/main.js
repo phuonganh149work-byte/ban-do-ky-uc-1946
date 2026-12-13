@@ -85,7 +85,7 @@
     bindLang();
 
     // Mở bằng đường link sâu (ví dụ mã QR riêng của 1 địa điểm) thì bỏ qua màn mở đầu
-    const deep = /^#\/(dd|tour|ho-chieu|tri-an|ve-du-an|nguon)/.test(location.hash);
+    const deep = /^#\/(dd|tour|ho-chieu|tri-an|nhan-gui|podcast|ve-du-an|nguon)/.test(location.hash);
     if (!deep) App.intro.show(() => App.map.invalidate());
     App.pages.route();
   }

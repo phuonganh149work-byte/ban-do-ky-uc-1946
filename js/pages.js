@@ -4,10 +4,9 @@
      #/dd/<id>     mở hồ sơ một địa điểm (dùng được cho mã QR riêng từng điểm)
      #/tour        gợi ý tour
      #/ho-chieu    sổ hộ chiếu ký ức
-     #/tri-an      góc tri ân (Google Form)
-     #/nhan-gui    nhắn gửi các bác cựu chiến binh (Padlet)
+     #/nhan-gui    nhắn gửi các bác cựu chiến binh (Padlet); #/tri-an cũ cũng mở trang này
      #/podcast     3 tập podcast + giới thiệu diễn giả
-     #/ve-du-an    về dự án
+     #/ve-du-an    về đội thi
      #/nguon       nguồn tư liệu
    ========================================================= */
 (function (App) {
@@ -31,9 +30,9 @@
       <section class="paper-card">
         <h2 class="sub">${t('team')}</h2>
         <p class="team-name ${ph(U.tx(team.name))}">${U.esc(U.tx(team.name))}</p>
-        <p class="muted ${ph(U.tx(team.school))}">${U.esc(U.tx(team.school))}</p>
+        ${U.isReal(U.tx(team.school)) ? `<p class="muted">${t('entryOf')} ${U.esc(U.tx(team.school))}</p>` : ''}
         <div class="story">${U.paragraphs(U.tx(team.intro))}</div>
-        <ul class="members">${(team.members || []).map(m => `<li><b class="${ph(m.name)}">${U.esc(m.name)}</b> <span class="${ph(U.tx(m.role))}">${U.esc(U.tx(m.role))}</span></li>`).join('')}</ul>
+        ${(team.members || []).filter(m => U.isReal(m.name)).length ? `<ul class="members">${team.members.filter(m => U.isReal(m.name)).map(m => `<li><b>${U.esc(m.name)}</b> <span>${U.isReal(U.tx(m.role)) ? U.esc(U.tx(m.role)) : ''}</span></li>`).join('')}</ul>` : ''}
       </section>
 
       <section class="paper-card">
@@ -101,8 +100,19 @@
   function podcastPage(body) {
     const ph = s => (String(s).indexOf('[ĐIỀN') !== -1 ? 'placeholder' : '');
     const eps = App.data.project.podcasts || [];
+    const people = App.data.project.witnesses || [];
+    // "speaker" có thể là tên một nhân vật trong video (lấy ảnh + giới thiệu từ mục witnesses) hoặc một object riêng
+    const findSpeaker = s => (typeof s === 'string' ? (people.find(w => w.name === s) || { name: s }) : (s || {}));
+    // tập podcast trên Google Drive: phát ngay trong trang (file phải để "Bất kỳ ai có đường liên kết")
+    const player = (url, title) => {
+      const id = driveId(url);
+      if (!id) return App.panel.podcastPlayer(url, title);
+      const e = encodeURIComponent(id);
+      return `<div class="drive-frame"><iframe src="https://drive.google.com/file/d/${e}/preview" title="${U.esc(title)}" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+        <a class="btn-mini" href="https://drive.google.com/file/d/${e}/view" target="_blank" rel="noopener">${App.icons.ui('external')} ${t('openDrive')}</a>`;
+    };
     body.innerHTML = `<p class="page__intro">${t('podcastIntro')}</p>` + eps.map((ep, i) => {
-      const sp = ep.speaker || {};
+      const sp = findSpeaker(ep.speaker);
       const photo = U.isReal(sp.photo)
         ? `<figure><img src="${U.esc(sp.photo)}" alt="${U.esc(sp.name)}" loading="lazy">${U.isReal(sp.photoSource) ? `<figcaption class="credit">${t('sourceLabel')}: ${U.esc(sp.photoSource)}</figcaption>` : ''}</figure>`
         : `<div class="witness__ph" aria-hidden="true">${App.icons.ui('headphones')}</div>`;
@@ -116,7 +126,7 @@
           <h2 class="ep__title ${ph(U.tx(ep.title))}">${U.esc(U.tx(ep.title))}</h2>
           ${U.hasText(U.tx(ep.description)) ? `<p>${U.esc(U.tx(ep.description))}</p>` : ''}
           ${speaker}
-          ${U.isReal(ep.url) ? App.panel.podcastPlayer(ep.url, U.tx(ep.title)) : `<span class="muted">${t('updating')}</span>`}
+          ${U.isReal(ep.url) ? player(ep.url, U.tx(ep.title)) : `<span class="muted">${t('updating')}</span>`}
         </section>`;
     }).join('');
     // ảnh bìa YouTube trong podcast: bấm để phát
@@ -197,7 +207,8 @@
   const PAGES = {
     'tour': { title: 'tourTitle', render: b => App.tours.renderPage(b) },
     'ho-chieu': { title: 'passportTitle', render: b => App.passport.renderPage(b) },
-    'tri-an': { title: 'thanksTitle', render: thanks },
+    // "Góc tri ân" đã gộp vào "Nhắn gửi các bác": link #/tri-an cũ vẫn mở trang Nhắn gửi
+    'tri-an': { title: 'messageTitle', render: message },
     'nhan-gui': { title: 'messageTitle', render: message },
     'podcast': { title: 'podcastTitle', render: podcastPage },
     've-du-an': { title: 'aboutTitle', render: about },
