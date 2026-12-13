@@ -160,8 +160,10 @@
 .ep__no { font-family: var(--f-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--red); margin: 0 0 4px; }
 .ep__title { font-family: var(--f-title); font-size: 19px; margin: 0 0 8px; }
 .ep__speaker { display: flex; gap: 12px; align-items: flex-start; padding: 10px; margin: 10px 0; background: rgba(205, 183, 138, .25); border-left: 4px solid var(--red); }
-.ep__speaker figure { margin: 0; flex: none; }
-.ep__speaker img, .ep__speaker .witness__ph { width: 64px; height: 80px; object-fit: cover; }
+.ep__speaker figure { margin: 0; flex: none; width: 76px; }
+.ep__speaker figcaption { font-size: 9px; line-height: 1.25; }
+.ep__speaker > div { flex: 1; min-width: 0; }
+.ep__speaker img, .ep__speaker .witness__ph { display: block; width: 76px; height: 96px; object-fit: cover; }
 .ep__speaker .witness__ph .ui-icon { width: 24px; height: 24px; }
 .ep__speaker p { margin: 2px 0 0; font-size: 14px; }
 .ep__label { font-family: var(--f-mono); font-size: 11px; text-transform: uppercase; color: var(--ink-soft); }
