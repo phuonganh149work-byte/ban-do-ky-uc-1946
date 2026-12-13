@@ -4,8 +4,8 @@
     "subtitle": { "vi": "Kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 – 19/12/2026)", "en": "80th anniversary of the National Resistance Day (19 Dec 1946 – 19 Dec 2026)" },
     "mapCenter": [21.0285, 105.8542],
     "mapZoom": 12,
-    "backgroundAudio": "",
-    "backgroundAudioCredit": "[ĐIỀN NỘI DUNG]",
+    "backgroundAudio": "assets/audio/the-parting.mp3",
+    "backgroundAudioCredit": "\"The Parting\" – Kevin MacLeod (incompetech.com)",
     "timeline": {
       "start": "1946-12-19T00:00",
       "end": "1947-02-17T23:59",
@@ -810,7 +810,7 @@
     "feedbackForm": "[ĐIỀN LINK GOOGLE FORM]",
     "padlet": { "url": "https://padlet.com/26050582/goc-tri-an-nhung-loi-chua-kip-noi-s0267zdveatwcjzrubce", "qr": "assets/img/tri-an/padlet-qr.png" },
     "sources": [
-      { "title": "[ĐIỀN NỘI DUNG: nguồn chung cho cả dự án]", "url": "[ĐIỀN LINK]" }
+      { "title": "Nhạc nền: \"The Parting\" – Kevin MacLeod (incompetech.com). Giấy phép Creative Commons: By Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/)", "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100638" }
     ]
   }
 }
